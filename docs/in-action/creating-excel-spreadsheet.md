@@ -21,14 +21,14 @@ Create Configuration for Excel
 
 1. [Create Your Configuration](/user-guide/configurations/#add-configuration).
 2. Select your desired Export Destination by clicking on the [Folder Icon](/user-guide/general/#export-destination).
-3. Select `Automatic` or `Manual` [Export Mode](/user-guide/general/#export-mode). `Automatic` **(Default)** begins the export as soon as a project is received.
+3. Select `Automatic` or `Manual` [Export Mode](/user-guide/general/#export-mode). `Automatic` <span class="md-badge">Default</span> begins the export as soon as a project is received.
 4. Optionally, under [Sheets](/user-guide/general/#sheets), enable the report worksheets you need — or turn on `Full Report` to include every optional sheet.
 5. Optionally, under [Columns](/user-guide/general/#columns), enable or disable the columns that appear on role inventory sheets.
 6. Optionally, under [Export Options](/user-guide/general/#export-options), enable `Include Speed Change Settings in Role Inventory` or `Include Screenshots in Role Inventory` when you need those Role Inventory extras (screenshots are saved with the Excel workbook, not the PDF).
 7. Return to Configurations to [Update Active Configuration](/user-guide/configurations/#update-active-configuration).
 
 !!! info "Info"
-    By **(Default)**, **Production Data** includes `Selected Roles Inventory` only. Sheet and column choices are optional — leave them as-is for a lean roles workbook, or tailor them for your deliverable before you save the Configuration.
+    By <span class="md-badge">Default</span>, **Production Data** includes `Selected Roles Inventory` only. Sheet and column choices are optional — leave them as-is for a lean roles workbook, or tailor them for your deliverable before you save the Configuration.
 
 ### Optional Sheet Selection
 

@@ -21,14 +21,14 @@ Create Configuration for PDF
 
 1. [Create Your Configuration](/user-guide/configurations/#add-configuration).
 2. Select your desired Export Destination by clicking on the [Folder Icon](/user-guide/general/#export-destination).
-3. Select `Automatic` or `Manual` [Export Mode](/user-guide/general/#export-mode). `Automatic` **(Default)** begins the export as soon as a project is received.
+3. Select `Automatic` or `Manual` [Export Mode](/user-guide/general/#export-mode). `Automatic` <span class="md-badge">Default</span> begins the export as soon as a project is received.
 4. Enable [Create PDF Report](/user-guide/general/#create-pdf-report) under Export Options.
 5. Optionally, under [Sheets](/user-guide/general/#sheets), enable the report worksheets you need — or turn on `Full Report` to include every optional sheet.
 6. Optionally, under [Columns](/user-guide/general/#columns), enable or disable the columns that appear on role inventory sheets.
 7. Return to Configurations to [Update Active Configuration](/user-guide/configurations/#update-active-configuration).
 
 !!! info "Info"
-    PDF uses the same active Configuration as Excel — there are no separate PDF sheet or column settings. By **(Default)**, only the Excel workbook is exported; enable `Create PDF Report` to write a matching `.pdf` alongside it.
+    PDF uses the same active Configuration as Excel — there are no separate PDF sheet or column settings. By <span class="md-badge">Default</span>, only the Excel workbook is exported; enable `Create PDF Report` to write a matching `.pdf` alongside it.
 
 ### Optional Sheet Selection
 

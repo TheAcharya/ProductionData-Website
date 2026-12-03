@@ -28,7 +28,7 @@ Each export is saved within a subfolder inside your chosen export destination. I
 
 Select your desired Export Mode.
 
-- **Automatic** **(Default)**
+- **Automatic** <span class="md-badge">Default</span>
 - **Manual**
 
 In `Automatic` mode, **Production Data** begins the export as soon as a project is received. In `Manual` mode, the project is queued on [Extract](/user-guide/extract) and you confirm the export with `Start Export` when you are ready.
@@ -49,7 +49,7 @@ The current mode is shown as a badge on [Extract](/user-guide/extract). You can 
 
 Select your desired Timecode Format.
 
-- **HH:MM:SS:FF** **(Default)**
+- **HH:MM:SS:FF** <span class="md-badge">Default</span>
 - **Frames**
 - **Feet+Frames**
 - **HH:MM:SS**
@@ -60,13 +60,13 @@ This setting controls how timeline time values appear in the Excel workbook.
 
 Checking `Exclude Disabled Clips` will prevent **Production Data** from including disabled clips in the report.
 
-By **(Default)**, disabled clips are included in the spreadsheet.
+By <span class="md-badge">Default</span>, disabled clips are included in the spreadsheet.
 
 ### Include Markers Outside Clip Boundaries
 
 Checking `Include Markers Outside Clip Boundaries` includes markers whose start falls outside the host clip’s media range — markers Final Cut Pro hides from the timeline and Tags list — on the `Markers` sheet.
 
-When enabled, the Markers sheet also gains a `Hidden` column: `✓` for markers outside clip boundaries and `✗` for markers inside. By **(Default)**, those out-of-bounds markers are omitted and the `Hidden` column is not shown.
+When enabled, the Markers sheet also gains a `Hidden` column: `✓` for markers outside clip boundaries and `✗` for markers inside. By <span class="md-badge">Default</span>, those out-of-bounds markers are omitted and the `Hidden` column is not shown.
 
 Enable this option when you need a complete marker inventory, including markers that are not visible in Final Cut Pro’s Tags. It only takes effect when `Markers` is enabled under [Sheets](#sheets).
 
@@ -77,7 +77,7 @@ Enable this option when you need a complete marker inventory, including markers 
 
 Checking `Include Speed Change Settings in Role Inventory` adds a `Speed Change Settings` column after `Effects` on Role Inventory sheets (`Selected Roles Inventory` and each per-role tab). Cells show the retime percent for clips with a non-identity speed change (for example `50.0%`); other clips leave the cell blank.
 
-By **(Default)**, this column is omitted. Enable it when you need speed-change values on the role inventory without opening the separate `Speed Change Effects` sheet. This option is independent of `Speed Change Effects` under [Sheets](#sheets).
+By <span class="md-badge">Default</span>, this column is omitted. Enable it when you need speed-change values on the role inventory without opening the separate `Speed Change Effects` sheet. This option is independent of `Speed Change Effects` under [Sheets](#sheets).
 
 !!! info "Info"
     The `Speed Change Settings` column is not listed under [Columns](#columns). It appears only when this option is on and cannot be excluded like other workbook columns.
@@ -86,7 +86,7 @@ By **(Default)**, this column is omitted. Enable it when you need speed-change v
 
 Checking `Include Screenshots in Role Inventory` adds a `Screenshot` column after `Row` on Role Inventory sheets and embeds a `Source In` frame grab in the Excel workbook (`.xlsx`). Embeds keep the image aspect ratio. The same export also saves full-frame PNGs in a `Screenshots` folder beside the workbook.
 
-By **(Default)**, screenshots are omitted. Enable this option when you want a visual reference on each inventory row. If media cannot be read, the cell is left blank and that row is left out of the `Screenshots` folder.
+By <span class="md-badge">Default</span>, screenshots are omitted. Enable this option when you want a visual reference on each inventory row. If media cannot be read, the cell is left blank and that row is left out of the `Screenshots` folder.
 
 PDF export is unaffected — the PDF does not include a Screenshot column, embeds, or the `Screenshots` folder.
 
@@ -129,13 +129,13 @@ The frame is taken at `Source In` relative to the asset start — not `Timeline 
 
 Checking `Distinguish Original and Proxy Media` separates missing original and proxy media into distinct columns on the `Media Summary` sheet, rather than combining them into a single Missing Media column.
 
-By **(Default)**, `Media Summary` uses one Missing Media column. Enable this option when you need to tell original and proxy media apart. It only takes effect when `Media Summary` is enabled under [Sheets](#sheets).
+By <span class="md-badge">Default</span>, `Media Summary` uses one Missing Media column. Enable this option when you need to tell original and proxy media apart. It only takes effect when `Media Summary` is enabled under [Sheets](#sheets).
 
 ### Protect Sheets
 
 Checking `Protect Sheets` applies worksheet protection to every sheet in the Excel workbook (`.xlsx`), including the cover sheet and all content sheets. This discourages accidental edits after export.
 
-By **(Default)**, sheets are not protected. Enable this option when you want a light edit lock on the spreadsheet. Excel still opens the file without a password, and anyone can turn protection off in Excel. This is an edit lock, not file-open encryption.
+By <span class="md-badge">Default</span>, sheets are not protected. Enable this option when you want a light edit lock on the spreadsheet. Excel still opens the file without a password, and anyone can turn protection off in Excel. This is an edit lock, not file-open encryption.
 
 `Protect Sheets` applies to the Excel workbook only. PDF export is unaffected — use Preview’s Encrypt (or another PDF tool) if you need to password-protect a PDF.
 
@@ -143,7 +143,7 @@ By **(Default)**, sheets are not protected. Enable this option when you want a l
 
 Checking `Create PDF Report` instructs **Production Data** to write a PDF report (`.pdf`) alongside the Excel workbook (`.xlsx`) for each export. Both files are saved in the same timestamped subfolder within your `Export Destination`.
 
-By **(Default)**, only the Excel workbook is exported. Enable this option when you need a shareable PDF for review or distribution. When enabled, **Production Data** exports `MyTimeline.xlsx` and `MyTimeline.pdf` in the same folder (for example, `My Project-2026-07-13-10-30-45/MyTimeline.xlsx` and `MyTimeline.pdf`).
+By <span class="md-badge">Default</span>, only the Excel workbook is exported. Enable this option when you need a shareable PDF for review or distribution. When enabled, **Production Data** exports `MyTimeline.xlsx` and `MyTimeline.pdf` in the same folder (for example, `My Project-2026-07-13-10-30-45/MyTimeline.xlsx` and `MyTimeline.pdf`).
 
 The PDF report is generated from the same built report as the Excel export. The columns, sheets, role inclusions, timecode format, and clip filtering reflected in the PDF are determined entirely by the [Active Configuration](/user-guide/configurations/#make-active-configuration) selected in the toolbar or [Configurations](/user-guide/configurations) panel.
 
@@ -168,7 +168,7 @@ To produce a different PDF layout or column set, switch to or update the appropr
 Sheets
 ///
 
-By **(Default)**, **Production Data** includes `Selected Roles Inventory` in the Excel report. This tab permits you to choose which worksheets are included in each export.
+By <span class="md-badge">Default</span>, **Production Data** includes `Selected Roles Inventory` in the Excel report. This tab permits you to choose which worksheets are included in each export.
 
 ### Full Report
 
@@ -176,7 +176,7 @@ Turning `Full Report` on enables every optional sheet below. Turning it off allo
 
 ### Report Sheets
 
-- **Selected Roles Inventory** **(Default)**
+- **Selected Roles Inventory** <span class="md-badge">Default</span>
 - **Markers**
 - **Keywords**
 - **Titles & Generators**
@@ -189,7 +189,7 @@ Turning `Full Report` on enables every optional sheet below. Turning it off allo
 
 A summary of enabled sheets is also shown in the status bar on [Extract](/user-guide/extract).
 
-Checking `Non-Standard Effects & Templates` includes non-Apple effects and Motion templates from the timeline on their own sheet. Missing effect or template paths are flagged as `MISSING`. By **(Default)**, this sheet is not included.
+Checking `Non-Standard Effects & Templates` includes non-Apple effects and Motion templates from the timeline on their own sheet. Missing effect or template paths are flagged as `MISSING`. By <span class="md-badge">Default</span>, this sheet is not included.
 
 !!! info "Info"
     In the Excel workbook, the worksheet tab may appear as `Non-Std Effects & Templates` because Excel limits sheet names to 31 characters. The Sheets toggle and Extract status bar use the full name.
@@ -211,7 +211,7 @@ The Excel and PDF report covers use a four-row branding stack: `Created by Produ
 
 The `Label` section controls that optional copyright line.
 
-Checking `Copyright` includes your text on the Excel cover (after Visit) and, when [Create PDF Report](#create-pdf-report) is enabled, on the PDF cover and centred in the PDF page footer. By **(Default)**, no copyright label is exported.
+Checking `Copyright` includes your text on the Excel cover (after Visit) and, when [Create PDF Report](#create-pdf-report) is enabled, on the PDF cover and centred in the PDF page footer. By <span class="md-badge">Default</span>, no copyright label is exported.
 
 Press `Edit Copyright` at the bottom of the Sheets tab to enter or change the text. Enter the string as typed — year, `©`, or any wording you prefer. **Production Data** does not insert a copyright symbol or year for you. When text is set, the current value is shown beside the button.
 
@@ -260,7 +260,7 @@ Notifications
 
 Select your desired Notification Frequency.
 - **Never**
-- **When Export Finishes** **(Default)**
+- **When Export Finishes** <span class="md-badge">Default</span>
 - **Each Report Step**
 
 !!! info "Info"
@@ -268,7 +268,7 @@ Select your desired Notification Frequency.
 
 ### Show Progress on Dock Icon
 
-By **(Default)** Progress Bar is shown on **Production Data**'s dock icon.
+By <span class="md-badge">Default</span> Progress Bar is shown on **Production Data**'s dock icon.
 
 ### Open macOS Notification Settings
 

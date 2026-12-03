@@ -47,7 +47,7 @@ Role exclusion does **not** filter `Transitions`, `Non-Standard Effects & Templa
 
 Behaviour depends on [Export Mode](/user-guide/general/#export-mode):
 
-- **Automatic** **(Default)** — dropping a project on Roles switches to [Extract](/user-guide/extract) and starts the export.
+- **Automatic** <span class="md-badge">Default</span> — dropping a project on Roles switches to [Extract](/user-guide/extract) and starts the export.
 - **Manual** — Roles stays open so you can review roles first. Switch to [Extract](/user-guide/extract) and press `Start Export` when you are ready.
 
 !!! info "Info"

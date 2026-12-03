@@ -21,14 +21,14 @@ Create Configuration for Excel
 
 1. [Create Your Configuration](/user-guide/configurations/#add-configuration).
 2. Select your desired Export Destination by clicking on the [Folder Icon](/user-guide/general/#export-destination).
-3. Select `Automatic` or `Manual` [Export Mode](/user-guide/general/#export-mode). `Automatic` **(Default)** begins the export as soon as a project is received.
+3. Select `Automatic` or `Manual` [Export Mode](/user-guide/general/#export-mode). `Automatic` <span class="md-badge">Default</span> begins the export as soon as a project is received.
 4. Enable [Include Screenshots in Role Inventory](/user-guide/general/#include-screenshots-in-role-inventory) under Export Options.
 5. Optionally, under [Sheets](/user-guide/general/#sheets), enable the report worksheets you need — or turn on `Full Report` to include every optional sheet.
 6. Optionally, under [Columns](/user-guide/general/#columns), enable or disable the columns that appear on role inventory sheets.
 7. Return to Configurations to [Update Active Configuration](/user-guide/configurations/#update-active-configuration).
 
 !!! info "Info"
-    By **(Default)**, screenshots are omitted. `Include Screenshots in Role Inventory` adds a `Screenshot` column in the Excel workbook (`.xlsx`) and saves full-frame PNGs in a `Screenshots` folder beside it. The PDF does not include screenshots. The `Screenshot` column is not listed under Columns.
+    By <span class="md-badge">Default</span>, screenshots are omitted. `Include Screenshots in Role Inventory` adds a `Screenshot` column in the Excel workbook (`.xlsx`) and saves full-frame PNGs in a `Screenshots` folder beside it. The PDF does not include screenshots. The `Screenshot` column is not listed under Columns.
 
 ### Optional Sheet Selection
 

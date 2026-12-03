@@ -53,3 +53,38 @@
 .md-nav--primary .md-nav__item:has(> a.md-nav__link[href$="disclaimers/"]) {
   display: none;
 }
+
+
+/* Inline badges (ReType [!badge] → Zensical) */
+.md-typeset .md-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  white-space: nowrap;
+  font-size: 0.65rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  height: 1.35em;
+  padding: 0 0.45em;
+  margin: 0 0.15em;
+  border-radius: 0.25rem;
+  border: 1px solid transparent;
+  color: var(--md-primary-bg-color);
+  background-color: var(--md-primary-fg-color);
+}
+
+/* Soft tint in light mode; solid fill stays readable in dark/slate */
+[data-md-color-scheme="default"] .md-typeset .md-badge {
+  color: var(--md-primary-fg-color);
+  background-color: color-mix(in srgb, var(--md-primary-fg-color) 16%, transparent);
+  border-color: color-mix(in srgb, var(--md-primary-fg-color) 40%, transparent);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .md-badge {
+  color: var(--md-primary-bg-color, #fff);
+  background-color: var(--md-accent-fg-color, var(--md-primary-fg-color));
+  border-color: transparent;
+  box-shadow: 0 0 0 1px color-mix(in srgb, #fff 12%, transparent);
+}
