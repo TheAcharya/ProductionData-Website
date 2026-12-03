@@ -1,7 +1,6 @@
 ---
-label: Privacy Policy
-icon: law
-order: -98
+title: "Privacy Policy"
+icon: octicons/law-24
 ---
 # Privacy Policy
 

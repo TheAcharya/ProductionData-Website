@@ -1,6 +1,8 @@
 ---
-layout: page
+title: "Disclaimers"
+icon: octicons/law-24
 ---
+
 # Disclaimers
 
 The author(s) have no affiliation with Apple, Microsoft, or Adobe in any capacity. All product names, logos, and brands are property of their respective owners.

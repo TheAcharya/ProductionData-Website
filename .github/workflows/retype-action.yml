@@ -1,21 +1,17 @@
 name: Publish Retype powered website to GitHub Pages
+# Manual only while docs/ uses Zensical Markdown. Live Pages still serve the
+# existing `retype` branch until you switch GitHub Pages to `zensical`.
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
 
 jobs:
   publish:
-    name: Publish to retype branch
-
     runs-on: ubuntu-latest
-
     permissions:
       contents: write
 
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
 

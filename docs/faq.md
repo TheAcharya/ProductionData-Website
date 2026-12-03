@@ -1,7 +1,6 @@
 ---
-label: FAQ
-icon: question
-order: -93
+title: "FAQ"
+icon: octicons/question-24
 ---
 # Frequently Asked Questions
 
@@ -69,7 +68,7 @@ On large or complex timelines this is expected rather than a freeze. Watch the [
 
 Leave `Create PDF Report` off for large jobs — the PDF can run to thousands of pages and can be impractical to open in Preview.
 
-See [Production Data appears hung while loading FCPXML / Roles take a long time](/troubleshooting#production-data-appears-hung-while-loading-fcpxml--roles-take-a-long-time).
+See [Production Data appears hung while loading FCPXML / Roles take a long time](/troubleshooting#production-data-appears-hung-while-loading-fcpxml-roles-take-a-long-time).
 
 ## Why does disabling a role affect other sheets too?
 

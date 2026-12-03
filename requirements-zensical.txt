@@ -1,0 +1,2 @@
+# Pinned for local scripts and CI. Bump deliberately.
+zensical==0.1.5

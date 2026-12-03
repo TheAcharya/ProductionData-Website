@@ -1,7 +1,6 @@
 ---
-label: Reviving A Lost Feature
-icon: file
-order: -2
+title: "Reviving A Lost Feature"
+icon: octicons/file-24
 ---
 # Reviving A Lost Feature
 
@@ -10,6 +9,9 @@ Those of us who have been in the industry long enough would recall [Legacy Final
 In that era, editors could export structured film lists from a timeline — cut events, optical effects, transitions, filter effects, and motion effects, together with their position on the timeline — for conforming, collaborating with lab and post teams, or sharing edit information with clients. Once a sequence was prepared for export, the dialog let you choose list format, the video track to base the list on, and which items to include — as PDF for easy reading and printing, or as XML for exchange with other software in the post-production pipeline.
 
 ![Export Film Lists](/assets/fcp7-01.png)
+/// caption
+Export Film Lists
+///
 
 PDF-format lists could be customised with item selection, column order, orientation, and font size, and settings could be saved and loaded across systems. This allowed collaborators to reference specific points in the project and stay organised throughout the editing process.
 

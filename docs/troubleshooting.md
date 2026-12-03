@@ -1,7 +1,6 @@
 ---
-label: Troubleshooting
-icon: tools
-order: -94
+title: "Troubleshooting"
+icon: octicons/tools-24
 ---
 # Troubleshooting
 
@@ -15,19 +14,20 @@ To access the logs for **Production Data**, navigate to the `Help` menu and sele
 
 This opens the Logs folder in Finder and writes a current snapshot of application activity to `productiondata_log.txt`. During parse and export, **Production Data** also writes `openfcpxmlkit_log.txt` in the same folder.
 
-!!!info Info
-Both files live under Application Support for **Production Data**. Share them only if you are comfortable doing so when requesting support — they may include project and file names from your machine.
-!!!
+!!! info "Info"
+    Both files live under Application Support for **Production Data**. Share them only if you are comfortable doing so when requesting support — they may include project and file names from your machine.
 
 ## Failed to export completely
 
 ![Failed to export completely](/assets/pd-troubleshooting_01.png)
+/// caption
+Failed to export completely
+///
 
 **Production Data** cannot write the Excel workbook until you choose an export destination.
 
-!!!info Info
-It is important to create your first [Configuration](/user-guide/configurations) with a valid `Export Folder` before exporting. Select a destination under `General` Settings, then press `⌘` `S` to `Update Active Configuration`.
-!!!
+!!! info "Info"
+    It is important to create your first [Configuration](/user-guide/configurations) with a valid `Export Folder` before exporting. Select a destination under `General` Settings, then press `⌘` `S` to `Update Active Configuration`.
 
 You will see this when:
 
@@ -37,9 +37,8 @@ You will see this when:
 
 On [Extract](/user-guide/extract), click the folder control in the footer, or open [General Settings](/user-guide/general) → `File` and choose a destination under `Export Destination`. Select a folder you can write to (for example on your Mac, an external drive, or a mounted network volume). Confirm the footer no longer shows `Please select!` — it should display the folder name — then provide your project again, or press `Start Export` if you are in `Manual` mode.
 
-!!!info Info
-The export folder is remembered with a security-scoped bookmark. **Production Data** does not store a plain file path as the source of truth. If the volume is disconnected later, see [Missing Folder!](#export-folder-shows-missing-folder).
-!!!
+!!! info "Info"
+    The export folder is remembered with a security-scoped bookmark. **Production Data** does not store a plain file path as the source of truth. If the volume is disconnected later, see [Missing Folder!](#export-folder-shows-missing-folder).
 
 ## Export Folder shows “Missing Folder!”
 
@@ -70,9 +69,8 @@ The [Roles](/user-guide/roles) panel stays empty until you load an FCPXML projec
 
 Drop an `.fcpxml` or `.fcpxmld` file onto Roles or Extract, drag a timeline / compound clip from Final Cut Pro, or use `File → Open…` (`⌘` `O`). Wait until the Roles footer shows roles loaded from your project, then review the Video and Audio tabs and export — or switch to Extract and press `Start Export` in `Manual` mode.
 
-!!!info Info
-There is no Clear or Refresh control for Roles. To refresh the list, load a project again.
-!!!
+!!! info "Info"
+    There is no Clear or Refresh control for Roles. To refresh the list, load a project again.
 
 ## Production Data appears hung while loading FCPXML / Roles take a long time
 
@@ -87,9 +85,8 @@ Complex `.fcpxml` / `.fcpxmld` files of around **10 MB and above** (feature cuts
 
 The second pass is expected. It is not the first load repeating because something failed.
 
-!!!warning Warning
-Leave `Create PDF Report` **off** for large jobs unless you truly need a PDF. A feature-length timeline or a `Full Report` export can run to **a thousand pages, and sometimes several thousand or more**. Preview can take a very long time to open, or the file can be impractical to use. The Excel workbook (`.xlsx`) is the complete dataset.
-!!!
+!!! warning "Warning"
+    Leave `Create PDF Report` **off** for large jobs unless you truly need a PDF. A feature-length timeline or a `Full Report` export can run to **a thousand pages, and sometimes several thousand or more**. Preview can take a very long time to open, or the file can be impractical to use. The Excel workbook (`.xlsx`) is the complete dataset.
 
 To keep large exports manageable:
 
@@ -137,9 +134,8 @@ The rest of the Excel (and optional PDF) report still exports normally. Turn off
 
 When the sheet is enabled and no referenced media is missing, Excel and PDF keep the headers and show a `No Missing Media` status row — that is expected, not an error.
 
-!!!info Info
-Checking `Distinguish Original and Proxy Media` only splits Missing Original / Missing Proxy columns; it does not grant broader disk access. `No Missing Media` also does not mean Role Inventory screenshots can be embedded — see [Role Inventory screenshots are blank](#role-inventory-screenshots-are-blank).
-!!!
+!!! info "Info"
+    Checking `Distinguish Original and Proxy Media` only splits Missing Original / Missing Proxy columns; it does not grant broader disk access. `No Missing Media` also does not mean Role Inventory screenshots can be embedded — see [Role Inventory screenshots are blank](#role-inventory-screenshots-are-blank).
 
 ## Install Location Warning
 
@@ -187,21 +183,19 @@ Use Clean Cache if staging files have accumulated after many Final Cut Pro drags
 
 Clean Cache is disabled while an export or roles load is in progress. Wait until the run finishes, then clean.
 
-!!!info Info
-Cache files may be named like `FCP Drop-…`. Export folders and `.xlsx` / `.pdf` names still use the project or clip name from the timeline — not the Cache staging name.
-!!!
+!!! info "Info"
+    Cache files may be named like `FCP Drop-…`. Export folders and `.xlsx` / `.pdf` names still use the project or clip name from the timeline — not the Cache staging name.
 
 ## PDF export looks different from Excel or truncates text
 
 `Create PDF Report` is experimental and optimised for A4 landscape. Tables paginate across pages and cell text may truncate. Matching sheet pages share a tint.
 
-!!!warning Warning
-On large or complex timelines the PDF can grow to **a thousand pages, and sometimes several thousand or more**, especially with `Full Report` enabled. Preview may take a very long time to open, or the file may be impractical to scroll or search. Leave `Create PDF Report` off for those jobs and use the Excel (`.xlsx`) workbook — it is the complete dataset and the practical deliverable.
-!!!
+!!! warning "Warning"
+    On large or complex timelines the PDF can grow to **a thousand pages, and sometimes several thousand or more**, especially with `Full Report` enabled. Preview may take a very long time to open, or the file may be impractical to scroll or search. Leave `Create PDF Report` off for those jobs and use the Excel (`.xlsx`) workbook — it is the complete dataset and the practical deliverable.
 
 The PDF uses the same active Configuration (sheets, columns, roles, timecode, and filters) — there are no separate PDF-only settings.
 
-See [Create PDF Report](/user-guide/general/#create-pdf-report) and [Production Data appears hung while loading FCPXML / Roles take a long time](#production-data-appears-hung-while-loading-fcpxml--roles-take-a-long-time).
+See [Create PDF Report](/user-guide/general/#create-pdf-report) and [Production Data appears hung while loading FCPXML / Roles take a long time](#production-data-appears-hung-while-loading-fcpxml-roles-take-a-long-time).
 
 ## Protect Sheets — I cannot open the file / where is the password?
 
@@ -289,9 +283,8 @@ Enabling a sheet under [Sheets](/user-guide/general/#sheets) includes that secti
 
 This is not an export failure. Confirm the timeline actually contains the items you expect for that sheet, or turn the sheet off if you do not need it. If you disabled every role that had matching Marker, Keyword, Title, Effects, or Speed Change rows, you would also see a `No … Found` status row on that sheet.
 
-!!!info Info
-Individual **per-role** inventory tabs may still be omitted when empty. `Summary` keeps its project-metrics layout rather than a `No … Found` status row.
-!!!
+!!! info "Info"
+    Individual **per-role** inventory tabs may still be omitted when empty. `Summary` keeps its project-metrics layout rather than a `No … Found` status row.
 
 ## Excel shows “Non-Std Effects & Templates” instead of the full name
 

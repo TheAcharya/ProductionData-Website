@@ -1,0 +1,167 @@
+# Stock Zensical configuration for Production Data.
+# Content lives in docs/. Local preview/build: ./scripts/local-zensical.sh
+
+[project]
+site_name = "Production Data"
+site_url = "http://productiondata.theacharya.co"
+site_description = "Production Data allows users to export Excel production reports from Final Cut Pro timelines."
+site_author = "The Acharya"
+copyright = '&copy; Copyright 2027 <a href="https://tech.theacharya.co">The Acharya</a>. All rights reserved. · <a href="/license/">License</a>'
+docs_dir = "docs"
+site_dir = "site"
+extra_css = ["stylesheets/extra.css"]
+
+exclude_docs = """
+retype.yml
+*.yml
+"""
+
+not_in_nav = """
+additional-credits.md
+license.md
+"""
+
+nav = [
+  { "Welcome" = "index.md" },
+  { "Case Study" = [
+    "case-study/final-cut-pro-enigma.md",
+    "case-study/reviving-a-lost-feature.md",
+    "case-study/alternative-report-generator.md",
+  ] },
+  { "Prologue" = "prologue.md" },
+  { "User Guide" = [
+    "user-guide/overview.md",
+    "user-guide/extract.md",
+    "user-guide/general.md",
+    "user-guide/roles.md",
+    "user-guide/configurations.md",
+    "user-guide/keyboard-shortcuts.md",
+  ] },
+  { "In Action" = [
+    "in-action/creating-excel-spreadsheet.md",
+    "in-action/creating-pdf-report.md",
+    "in-action/reviewing-roles.md",
+    "in-action/include-screenshots.md",
+  ] },
+  { "FAQ" = "faq.md" },
+  { "Troubleshooting" = "troubleshooting.md" },
+  { "Press Kit & Media" = "press-kit-media.md" },
+  { "Epilogue" = "epilogue.md" },
+  { "Release Notes" = "release-notes.md" },
+  { "Privacy Policy" = "privacy.md" },
+  { "The Acharya" = "the-acharya.md" },
+  { "Credits" = "credits.md" },
+  { "Disclaimers" = "disclaimers.md" },
+]
+
+[project.theme]
+variant = "modern"
+language = "en"
+logo = "static/logo.png"
+favicon = "static/favicon.ico"
+custom_dir = "overrides"
+features = [
+  "announce.dismiss",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "content.footnote.tooltips",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.path",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+]
+
+[project.theme.icon.admonition]
+video = "octicons/video-24"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[project.extra]
+generator = false
+
+[[project.extra.social]]
+icon = "fontawesome/brands/apple"
+link = "https://apps.apple.com/app/production-data/id6788936506"
+name = "Mac App Store"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/sponsors/TheAcharya"
+name = "Sponsor"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/bluesky"
+link = "https://bsky.app/profile/vigneswaranrajkumar.com"
+name = "Vigneswaran Rajkumar"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/bluesky"
+link = "https://bsky.app/profile/theacharya.co"
+name = "The Acharya"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+pymdownx.blocks.caption = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.caret = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tilde = {}
+
+# Built-in image lightbox (click to zoom)
+[project.markdown_extensions.zensical.extensions.glightbox]
+auto = true
+auto_caption = true
+
+# Shared front matter per docs/ folder (e.g. social card image)
+[project.plugins.meta]
+
+# Open Graph / Twitter link-preview cards
+# Default site card; override per page/folder via social.cards_layout_options
+[project.plugins.social]
+cards_layout = "branded-image"
+cards_layout_options.background_image = "docs/static/production-data-social-card.png"

@@ -1,0 +1,13 @@
+{#-
+  Inject site-wide head/body snippets (ReType docs/_includes equivalent).
+-#}
+{% extends "base.html" %}
+
+{% block extrahead %}
+  {% include "partials/includes/head.html" %}
+{% endblock %}
+
+{% block header %}
+  {% include "partials/includes/body-top.html" %}
+  {{ super() }}
+{% endblock %}

@@ -1,16 +1,16 @@
 ---
-label: Welcome
-description: Production Data allows users to export Excel production reports from Final Cut Pro timelines.
-icon: home
-order: -1
-image: /static/production-data-social-card.png
+title: "Welcome"
+icon: octicons/home-24
+description: "Production Data allows users to export Excel production reports from Final Cut Pro timelines."
 ---
 
 # Production Data
 
-> [:icon-desktop-download: Available on the Mac App Store for USD $5.99.](https://apps.apple.com/app/production-data/id6788936506)
+> [:octicons-desktop-download-24: Available on the Mac App Store for USD $5.99.](https://apps.apple.com/app/production-data/id6788936506)
 
 ![](/static/production-data-social-card.png)
+/// caption
+///
 
 The lightweight spreadsheet creation application crafted for [Final Cut Pro](https://www.apple.com/final-cut-pro/). It serves as a native macOS frontend, allowing users to conveniently export structured Excel production reports from Final Cut Pro projects, powered by [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), a free and open-source, experimental FCPXML parsing engine.
 
@@ -46,45 +46,56 @@ The lightweight spreadsheet creation application crafted for [Final Cut Pro](htt
 
 ## Demo
 
-==- Creating Excel Spreadsheet
+??? video "Creating Excel Spreadsheet"
 
-<video controls width="1920">
-  <source src="/assets/pd-create-excel-spreadsheet-02.mp4" type="video/mp4">
-Your browser does not support the video tag.
-</video>
+    <video controls playsinline preload="metadata" poster="/assets/pd-create-excel-spreadsheet-01.gif" width="1920">
+      <source src="/assets/pd-create-excel-spreadsheet-02.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+    </video>
 
-==- Creating PDF Report
+??? video "Creating PDF Report"
 
-<video controls width="1920">
-  <source src="/assets/pd-create-pdf-report-02.mp4" type="video/mp4">
-Your browser does not support the video tag.
-</video>
+    <video controls playsinline preload="metadata" poster="/assets/pd-create-pdf-report-01.gif" width="1920">
+      <source src="/assets/pd-create-pdf-report-02.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+    </video>
 
-==- Reviewing Roles
+??? video "Reviewing Roles"
 
-<video controls width="1920">
-  <source src="/assets/pd-reviewing-roles-02.mp4" type="video/mp4">
-Your browser does not support the video tag.
-</video>
+    <video controls playsinline preload="metadata" poster="/assets/pd-reviewing-roles-01.gif" width="1920">
+      <source src="/assets/pd-reviewing-roles-02.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+    </video>
 
-==- Include Screenshots
+??? video "Include Screenshots"
 
-<video controls width="1920">
-  <source src="/assets/pd-include-screenshots-02.mp4" type="video/mp4">
-Your browser does not support the video tag.
-</video>
+    <video controls playsinline preload="metadata" poster="/assets/pd-include-screenshots-01.gif" width="1920">
+      <source src="/assets/pd-include-screenshots-02.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+    </video>
 
-===
 
 ## Screenshot
 
 ![Main Extract Window](/assets/pd-main.png)
+/// caption
+Main Extract Window
+///
 
 ![General Settings](/assets/pd-general-settings.png)
+/// caption
+General Settings
+///
 
 ![Roles](/assets/pd-roles-settings.png)
+/// caption
+Roles
+///
 
 ![Configuration Settings](/assets/pd-configuration-settings.png)
+/// caption
+Configuration Settings
+///
 
 ## System Requirements
 

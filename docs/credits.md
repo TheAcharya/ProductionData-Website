@@ -1,7 +1,6 @@
 ---
-label: Credits
-icon: people
-order: -100
+title: "Credits"
+icon: octicons/people-24
 ---
 # Credits
 
@@ -17,10 +16,10 @@ Created by [Vigneswaran Rajkumar](https://github.com/IAmVigneswaran) ([1.0.0 ...
 Icon Design by [Bor Jen Goh](https://www.artstation.com/borjengoh)
 
 ### Additional Credits
-Production Data also utilises other [open-source projects and libraries](additional-credits.md).
+Production Data also utilises other [open-source projects and libraries](/additional-credits/).
 
 ### Special Thanks
 I extend my sincere appreciation to [Milán Várady](https://github.com/milanvarady), [Steffan Andrews](https://github.com/orchetect) and [Chris Hocking](https://github.com/latenitefilms) for the invaluable insights and inspirations provided, as well as to the entirety of the Final Cut Pro and Open-Source Community.
 
 ### Disclaimers
-General information on disclaimers can be found [here](disclaimers.md).
+General information on disclaimers can be found [here](/disclaimers/).

@@ -1,6 +1,8 @@
 ---
-layout: page
+title: "Additional Credits"
+icon: octicons/people-24
 ---
+
 # Additional Credits
 
 Production Data is also made possible because of the hard work of these amazing open-source projects and libraries. :heart:
