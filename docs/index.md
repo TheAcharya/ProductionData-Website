@@ -6,6 +6,8 @@ description: "Production Data allows users to export Excel production reports fr
 
 # Production Data
 
+Production Data allows users to export Excel production reports from Final Cut Pro timelines.
+
 > [:octicons-desktop-download-24: Available on the Mac App Store for USD $5.99.](https://apps.apple.com/app/production-data/id6788936506)
 
 ![](/static/production-data-social-card.png)
