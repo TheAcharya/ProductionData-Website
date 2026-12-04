@@ -1,6 +1,6 @@
 ---
 title: "Release Notes"
-icon: octicons/note-24
+icon: octicons/project-roadmap-24
 ---
 # Release Notes
 
