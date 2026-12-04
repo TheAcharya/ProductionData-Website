@@ -101,9 +101,9 @@ Configuration Settings
 
 ## System Requirements
 
-macOS 26.0 or later
-Final Cut Pro 12.0 (Lifetime / Perpetual Version) or later
-Final Cut Pro Creator Studio 12.0 (Subscription Version) or later
+macOS 26.0 or later<br>
+Final Cut Pro 12.0 (Lifetime / Perpetual Version) or later<br>
+Final Cut Pro Creator Studio 12.0 (Subscription Version) or later<br>
 Runs only on Apple silicon Macs
 
 ## Use Cases
