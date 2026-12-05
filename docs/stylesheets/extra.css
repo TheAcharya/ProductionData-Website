@@ -45,7 +45,7 @@
 
 .md-typeset .video > .admonition-title,
 .md-typeset .video > summary {
-  background-color: color-mix(in srgb, var(--md-accent-fg-color) 10%, transparent);
+  background-color: transparent;
 }
 
 .md-typeset .video > .admonition-title::before,
