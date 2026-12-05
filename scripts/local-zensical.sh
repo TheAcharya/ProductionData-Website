@@ -8,7 +8,7 @@
 #   ./scripts/local-zensical.sh              # build
 #   ./scripts/local-zensical.sh --serve      # preview (default :8000)
 #   ./scripts/local-zensical.sh --convert    # ReType → Zensical Markdown
-#   ./scripts/local-zensical.sh --clean
+#   ./scripts/local-zensical.sh --clean    # remove .build/, site/, .cache/
 #
 
 set -euo pipefail
@@ -21,6 +21,7 @@ NC='\033[0m'
 
 BUILD_DIR=".build"
 SITE_DIR="site"
+CACHE_DIR=".cache"
 PYTHON_STANDALONE_RELEASE_TAG="20260510"
 PYTHON_STANDALONE_VERSION="3.14.5"
 PIP_VERSION="26.3"
@@ -179,9 +180,9 @@ run_serve() {
 
 run_clean() {
   local root="$1"
-  print_status "Removing $BUILD_DIR/ and $SITE_DIR/..."
-  chmod -R u+w "$root/$BUILD_DIR" 2>/dev/null || true
-  rm -rf "$root/$BUILD_DIR" "$root/$SITE_DIR"
+  print_status "Removing $BUILD_DIR/, $SITE_DIR/, and $CACHE_DIR/..."
+  chmod -R u+w "$root/$BUILD_DIR" "$root/$CACHE_DIR" 2>/dev/null || true
+  rm -rf "$root/$BUILD_DIR" "$root/$SITE_DIR" "$root/$CACHE_DIR"
   print_success "Clean complete"
 }
 
@@ -193,7 +194,7 @@ Usage:
   ./scripts/local-zensical.sh            Build static site into site/
   ./scripts/local-zensical.sh --serve    Live preview
   ./scripts/local-zensical.sh --convert  Port ReType syntax → Zensical Markdown
-  ./scripts/local-zensical.sh --clean    Remove .build/ and site/
+  ./scripts/local-zensical.sh --clean    Remove .build/, site/, and .cache/
   ./scripts/local-zensical.sh --help
 
 EOF
