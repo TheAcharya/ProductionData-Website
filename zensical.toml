@@ -79,6 +79,7 @@ features = [
 
 [project.theme.icon.admonition]
 video = "octicons/video-24"
+download = "octicons/desktop-download-24"
 
 [[project.theme.palette]]
 scheme = "slate"

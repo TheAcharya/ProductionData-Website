@@ -46,6 +46,21 @@
   margin: 0.5rem 0 1rem;
 }
 
+/* Compact "download" admonition (Welcome Mac App Store callout) */
+.md-typeset .admonition.download {
+  border-color: var(--md-accent-fg-color);
+}
+
+.md-typeset .download > .admonition-title {
+  background-color: transparent;
+}
+
+.md-typeset .download > .admonition-title::before {
+  background-color: var(--md-accent-fg-color);
+  -webkit-mask-image: var(--md-admonition-icon--download);
+  mask-image: var(--md-admonition-icon--download);
+}
+
 /* Custom "video" admonition (Demo expanders on Welcome) */
 .md-typeset .admonition.video,
 .md-typeset details.video {
