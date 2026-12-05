@@ -29,7 +29,7 @@ Create Configuration for Roles
 
 ## Review Roles
 
-<video controls width="1920">
+<video class="pd-videojs" controls width="1920" preload="auto" playsinline>
   <source src="/assets/pd-reviewing-roles-02.mp4" type="video/mp4">
 Your browser does not support the video tag.
 </video>

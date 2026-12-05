@@ -10,6 +10,7 @@ copyright = '&copy; Copyright 2027 <a href="https://tech.theacharya.co">The Acha
 docs_dir = "docs"
 site_dir = "site"
 extra_css = ["stylesheets/extra.css"]
+extra_javascript = ["javascripts/videojs.js"]
 
 exclude_docs = """
 retype.yml

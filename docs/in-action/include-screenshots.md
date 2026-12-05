@@ -57,7 +57,7 @@ The `Screenshot` column is controlled under [Export Options](/user-guide/general
 
 ## Final Cut Pro to Excel Spreadsheet
 
-<video controls width="1920">
+<video class="pd-videojs" controls width="1920" preload="auto" playsinline>
   <source src="/assets/pd-include-screenshots-02.mp4" type="video/mp4">
 Your browser does not support the video tag.
 </video>

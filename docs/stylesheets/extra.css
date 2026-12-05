@@ -30,6 +30,13 @@
 }
 
 
+/* Stock Video.js layout only — no custom skin */
+.md-typeset .video-js {
+  width: 100%;
+  max-width: 100%;
+  margin: 0.5rem 0 1rem;
+}
+
 /* Custom "video" admonition (Demo expanders on Welcome) */
 .md-typeset .admonition.video,
 .md-typeset details.video {
