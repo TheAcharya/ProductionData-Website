@@ -1,0 +1,148 @@
+/* Brand colour #64cf7e (primary + accent) */
+:root > * {
+  --md-primary-fg-color: #64cf7e;
+  --md-primary-fg-color--light: #9edfb0;
+  --md-primary-fg-color--dark: #3a9a52;
+  --md-accent-fg-color: #64cf7e;
+  --md-accent-fg-color--transparent: #64cf7e1a;
+}
+
+/* Larger site name + logo in header */
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  height: 1.8rem;
+}
+
+.md-header__title {
+  font-size: 1.15rem;
+}
+
+.md-nav .md-nav__title[for=__drawer] .md-logo {
+  width: 2.2rem;
+  height: 2.2rem;
+}
+
+/* Smaller image captions (Zensical figures) */
+.md-typeset figcaption {
+  font-size: 0.7rem;
+  margin-top: 0.5em;
+}
+
+/* Full-width Markdown tables */
+.md-typeset__table {
+  width: 100%;
+}
+
+.md-typeset__table table:not([class]) {
+  display: table;
+  width: 100%;
+}
+
+
+/* Stock Video.js layout only — no custom skin */
+.md-typeset .video-js {
+  width: 100%;
+  max-width: 100%;
+  margin: 0.5rem 0 1rem;
+}
+
+/* Compact branded callouts (Welcome download, press kit, see-also) */
+.md-typeset .admonition.download,
+.md-typeset .admonition.zip,
+.md-typeset .admonition.file,
+.md-typeset .admonition.guide {
+  border-color: var(--md-accent-fg-color);
+}
+
+.md-typeset .download > .admonition-title,
+.md-typeset .zip > .admonition-title,
+.md-typeset .file > .admonition-title,
+.md-typeset .guide > .admonition-title {
+  background-color: transparent;
+}
+
+.md-typeset .download > .admonition-title::before,
+.md-typeset .zip > .admonition-title::before,
+.md-typeset .file > .admonition-title::before,
+.md-typeset .guide > .admonition-title::before {
+  background-color: var(--md-accent-fg-color);
+}
+
+.md-typeset .download > .admonition-title::before {
+  -webkit-mask-image: var(--md-admonition-icon--download);
+  mask-image: var(--md-admonition-icon--download);
+}
+
+.md-typeset .zip > .admonition-title::before {
+  -webkit-mask-image: var(--md-admonition-icon--zip);
+  mask-image: var(--md-admonition-icon--zip);
+}
+
+.md-typeset .file > .admonition-title::before {
+  -webkit-mask-image: var(--md-admonition-icon--file);
+  mask-image: var(--md-admonition-icon--file);
+}
+
+.md-typeset .guide > .admonition-title::before {
+  -webkit-mask-image: var(--md-admonition-icon--guide);
+  mask-image: var(--md-admonition-icon--guide);
+}
+
+/* Custom "video" admonition (Demo expanders on Welcome) */
+.md-typeset .admonition.video,
+.md-typeset details.video {
+  border-color: var(--md-accent-fg-color);
+}
+
+.md-typeset .video > .admonition-title,
+.md-typeset .video > summary {
+  background-color: transparent;
+}
+
+.md-typeset .video > .admonition-title::before,
+.md-typeset .video > summary::before {
+  background-color: var(--md-accent-fg-color);
+  -webkit-mask-image: var(--md-admonition-icon--video);
+  mask-image: var(--md-admonition-icon--video);
+}
+
+/* Keep Disclaimers in nav sequence for footer Previous/Next, hide from sidebar */
+.md-nav--primary .md-nav__item:has(> a.md-nav__link[href$="/disclaimers/"]),
+.md-nav--primary .md-nav__item:has(> a.md-nav__link[href$="disclaimers/"]) {
+  display: none;
+}
+
+
+/* Inline badges (ReType [!badge] → Zensical) */
+.md-typeset .md-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  white-space: nowrap;
+  font-size: 0.65rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  height: 1.35em;
+  padding: 0 0.45em;
+  margin: 0 0.15em;
+  border-radius: 0.25rem;
+  border: 1px solid transparent;
+  color: var(--md-primary-bg-color);
+  background-color: var(--md-primary-fg-color);
+}
+
+/* Soft tint in light mode; solid fill stays readable in dark/slate */
+[data-md-color-scheme="default"] .md-typeset .md-badge {
+  color: var(--md-primary-fg-color);
+  background-color: color-mix(in srgb, var(--md-primary-fg-color) 16%, transparent);
+  border-color: color-mix(in srgb, var(--md-primary-fg-color) 40%, transparent);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .md-badge {
+  color: var(--md-primary-bg-color, #fff);
+  background-color: var(--md-accent-fg-color, var(--md-primary-fg-color));
+  border-color: transparent;
+  box-shadow: 0 0 0 1px color-mix(in srgb, #fff 12%, transparent);
+}
