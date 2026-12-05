@@ -55,7 +55,7 @@ On the [Columns](/user-guide/general/#columns) tab, use the table to turn indivi
 
 ## Final Cut Pro to Excel Spreadsheet
 
-<video class="pd-videojs" controls width="1920" preload="auto" playsinline>
+<video class="docs-videojs" controls width="1920" preload="auto" playsinline>
   <source src="/assets/pd-create-excel-spreadsheet-02.mp4" type="video/mp4">
 Your browser does not support the video tag.
 </video>

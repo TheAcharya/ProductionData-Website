@@ -1,4 +1,4 @@
-/* Stock Video.js for docs demos — load only when a .pd-videojs player is present. */
+/* Stock Video.js for docs demos — load only when a .docs-videojs player is present. */
 (function () {
   var VIDEO_JS_CSS = "https://vjs.zencdn.net/8.23.4/video-js.css";
   var VIDEO_JS_JS = "https://vjs.zencdn.net/8.23.4/video.min.js";
@@ -14,18 +14,18 @@
     }
 
     loadPromise = new Promise(function (resolve, reject) {
-      if (!document.querySelector('link[data-pd-videojs="css"]')) {
+      if (!document.querySelector('link[data-docs-videojs="css"]')) {
         var link = document.createElement("link");
         link.rel = "stylesheet";
         link.href = VIDEO_JS_CSS;
-        link.setAttribute("data-pd-videojs", "css");
+        link.setAttribute("data-docs-videojs", "css");
         document.head.appendChild(link);
       }
 
       var script = document.createElement("script");
       script.src = VIDEO_JS_JS;
       script.async = true;
-      script.setAttribute("data-pd-videojs", "js");
+      script.setAttribute("data-docs-videojs", "js");
       script.onload = function () {
         resolve();
       };
@@ -93,7 +93,7 @@
   }
 
   function initPlayers() {
-    var nodes = document.querySelectorAll("video.pd-videojs");
+    var nodes = document.querySelectorAll("video.docs-videojs");
     if (!nodes.length) {
       disposeOrphans();
       return;

@@ -50,28 +50,28 @@ The lightweight spreadsheet creation application crafted for [Final Cut Pro](htt
 
 ??? video "Creating Excel Spreadsheet"
 
-    <video class="pd-videojs" controls playsinline preload="auto" width="1920">
+    <video class="docs-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/pd-create-excel-spreadsheet-02.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
 
 ??? video "Creating PDF Report"
 
-    <video class="pd-videojs" controls playsinline preload="auto" width="1920">
+    <video class="docs-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/pd-create-pdf-report-02.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
 
 ??? video "Reviewing Roles"
 
-    <video class="pd-videojs" controls playsinline preload="auto" width="1920">
+    <video class="docs-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/pd-reviewing-roles-02.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
 
 ??? video "Include Screenshots"
 
-    <video class="pd-videojs" controls playsinline preload="auto" width="1920">
+    <video class="docs-videojs" controls playsinline preload="auto" width="1920">
       <source src="/assets/pd-include-screenshots-02.mp4" type="video/mp4">
     Your browser does not support the video tag.
     </video>
