@@ -27,7 +27,7 @@ Failed to export completely
 **Production Data** cannot write the Excel workbook until you choose an export destination.
 
 !!! info "Info"
-    It is important to create your first [Configuration](/user-guide/configurations) with a valid `Export Folder` before exporting. Select a destination under `General` Settings, then press `⌘` `S` to `Update Active Configuration`.
+    It is important to create your first [Configuration](/user-guide/configurations) with a valid `Export Folder` before exporting. Select a destination under `General` Settings, then press ++cmd+s++ to `Update Active Configuration`.
 
 You will see this when:
 
@@ -67,7 +67,7 @@ Press `Close` on the progress footer when you are finished reviewing the result.
 
 The [Roles](/user-guide/roles) panel stays empty until you load an FCPXML project. Tables appear only after a successful roles session.
 
-Drop an `.fcpxml` or `.fcpxmld` file onto Roles or Extract, drag a timeline / compound clip from Final Cut Pro, or use `File → Open…` (`⌘` `O`). Wait until the Roles footer shows roles loaded from your project, then review the Video and Audio tabs and export — or switch to Extract and press `Start Export` in `Manual` mode.
+Drop an `.fcpxml` or `.fcpxmld` file onto Roles or Extract, drag a timeline / compound clip from Final Cut Pro, or use `File → Open…` (++cmd+o++). Wait until the Roles footer shows roles loaded from your project, then review the Video and Audio tabs and export — or switch to Extract and press `Start Export` in `Manual` mode.
 
 !!! info "Info"
     There is no Clear or Refresh control for Roles. To refresh the list, load a project again.
@@ -112,7 +112,7 @@ Behaviour depends on [Export Mode](/user-guide/general/#export-mode):
 - **Automatic** — drop on Roles should switch to Extract and begin the export (after a folder is set).
 - **Manual** — Roles stays open so you can review enable/disable settings. Switch to Extract and press `Start Export` when you are ready.
 
-If you expected an immediate export, switch to `Automatic` under General → File, or use `⌘` `⇧` `E`.
+If you expected an immediate export, switch to `Automatic` under General → File, or use ++cmd+shift+e++.
 
 ## Only one project is accepted when I drop several files
 
@@ -155,8 +155,8 @@ See [Configurations](/user-guide/configurations).
 
 The orange `Changed` badge means the active non-default configuration has unsaved edits compared with its saved preset.
 
-- Press `Update Active Configuration` (`⌘` `S`) to save, **or**
-- Discard changes from the Configurations panel or menu (`⌘` `Z`)
+- Press `Update Active Configuration` (++cmd+s++) to save, **or**
+- Discard changes from the Configurations panel or menu (++cmd+z++)
 
 Exports still use your current in-memory settings even when `Changed` is visible — the badge is a reminder to save the preset if you want those settings kept for next time.
 
@@ -177,7 +177,7 @@ Enable `Show Progress on Dock Icon` under General → Notifications. Progress ap
 
 ## Clean Cache — when should I use it?
 
-`File` → `Show Cache` reveals the temporary FCPXML staging folder. `File` → `Clean Cache` (`⌘` `K`) empties that folder only.
+`File` → `Show Cache` reveals the temporary FCPXML staging folder. `File` → `Clean Cache` (++cmd+k++) empties that folder only.
 
 Use Clean Cache if staging files have accumulated after many Final Cut Pro drags or text clippings. It does **not** delete preferences, Configurations, Logs, or your export folder.
 
@@ -265,7 +265,7 @@ Role exclusion does **not** filter `Transitions`, `Non-Standard Effects & Templa
 
 Long role names may appear truncated on per-role Excel inventory tabs (Excel’s 31-character sheet-name limit). Disabling that truncated Roles entry still omits the matching full-length Role ▸ Subrole rows on Selected Roles Inventory and the other role-bearing sheets. On Video & Audio Effects, exclusion also matches full inventory Role ▸ Subrole names, bare main-role fields, and raw Final Cut Pro role ids.
 
-If you expected a role to remain on Markers, Effects, or Summary, enable it again on the `Video` or `Audio` tab, press `Update Active Configuration` (`⌘` `S`), and export once more. See [Roles](/user-guide/roles).
+If you expected a role to remain on Markers, Effects, or Summary, enable it again on the `Video` or `Audio` tab, press `Update Active Configuration` (++cmd+s++), and export once more. See [Roles](/user-guide/roles).
 
 ## An enabled sheet shows “No … Found” or looks empty
 

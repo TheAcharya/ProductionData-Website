@@ -13,9 +13,9 @@ You can use keyboard shortcuts to quickly accomplish common tasks in **Productio
 
 | Action | Shortcut |
 |---|---|
-| Open | `⌘` `O` |
-| Switch Export Mode | `⌘` `⇧` `E` |
-| Clean Cache | `⌘` `K` |
+| Open | ++cmd+o++ |
+| Switch Export Mode | ++cmd+shift+e++ |
+| Clean Cache | ++cmd+k++ |
 
 ## Main Application
 
@@ -30,7 +30,7 @@ You can use keyboard shortcuts to quickly accomplish common tasks in **Productio
 
 | Action | Shortcut |
 |---|---|
-| [Make Active Configuration](/user-guide/configurations/#make-active-configuration) | `⌘` `1` ... `⌘` `9` |
-| [Duplicate Configuration](/user-guide/configurations/#duplicate-configuration) | `⌘` `D` |
-| [Update Active Configuration](/user-guide/configurations/#update-active-configuration) | `⌘` `S` |
-| Discard Changes | `⌘` `Z` |
+| [Make Active Configuration](/user-guide/configurations/#make-active-configuration) | ++cmd+1++ … ++cmd+9++ |
+| [Duplicate Configuration](/user-guide/configurations/#duplicate-configuration) | ++cmd+d++ |
+| [Update Active Configuration](/user-guide/configurations/#update-active-configuration) | ++cmd+s++ |
+| Discard Changes | ++cmd+z++ |
