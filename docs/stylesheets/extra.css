@@ -1,3 +1,12 @@
+/* Brand colour #64cf7e (primary + accent) */
+:root > * {
+  --md-primary-fg-color: #64cf7e;
+  --md-primary-fg-color--light: #9edfb0;
+  --md-primary-fg-color--dark: #3a9a52;
+  --md-accent-fg-color: #64cf7e;
+  --md-accent-fg-color--transparent: #64cf7e1a;
+}
+
 /* Larger site name + logo in header */
 .md-header__button.md-logo img,
 .md-header__button.md-logo svg {
