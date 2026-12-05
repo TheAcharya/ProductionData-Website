@@ -123,7 +123,7 @@ The frame is taken at `Source In` relative to the asset start — not `Timeline 
 !!! info "Info"
     The `Screenshot` column is not listed under [Columns](#columns). It appears only when this option is on and cannot be excluded like other workbook columns.
 
-[:octicons-paper-airplane-24: Include Screenshots](/in-action/include-screenshots/){ .md-button .md-button--primary }
+!!! guide "[Include Screenshots](/in-action/include-screenshots/)"
 
 ### Distinguish Original and Proxy Media
 
@@ -157,7 +157,7 @@ To produce a different PDF layout or column set, switch to or update the appropr
 !!! warning "Warning"
     On large or complex timelines — especially with `Full Report` enabled — the PDF can run to **a thousand pages, and sometimes several thousand or more**. Preview can take a very long time to open, or the file can be impractical to use. Leave `Create PDF Report` off for those jobs.
 
-[:octicons-paper-airplane-24: Creating PDF Report](/in-action/creating-pdf-report/){ .md-button .md-button--primary }
+!!! guide "[Creating PDF Report](/in-action/creating-pdf-report/)"
 
 <hr>
 

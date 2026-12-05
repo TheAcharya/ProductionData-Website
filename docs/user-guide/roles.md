@@ -53,4 +53,4 @@ Behaviour depends on [Export Mode](/user-guide/general/#export-mode):
 !!! info "Info"
     To update the roles list, load a project again.
 
-[:octicons-paper-airplane-24: Reviewing Roles](/in-action/reviewing-roles/){ .md-button .md-button--primary }
+!!! guide "[Reviewing Roles](/in-action/reviewing-roles/)"

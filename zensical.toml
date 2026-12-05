@@ -80,6 +80,9 @@ features = [
 [project.theme.icon.admonition]
 video = "octicons/video-24"
 download = "octicons/desktop-download-24"
+zip = "octicons/file-zip-24"
+file = "octicons/file-24"
+guide = "octicons/paper-airplane-24"
 
 [[project.theme.palette]]
 scheme = "slate"

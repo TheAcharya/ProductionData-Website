@@ -46,19 +46,46 @@
   margin: 0.5rem 0 1rem;
 }
 
-/* Compact "download" admonition (Welcome Mac App Store callout) */
-.md-typeset .admonition.download {
+/* Compact branded callouts (Welcome download, press kit, see-also) */
+.md-typeset .admonition.download,
+.md-typeset .admonition.zip,
+.md-typeset .admonition.file,
+.md-typeset .admonition.guide {
   border-color: var(--md-accent-fg-color);
 }
 
-.md-typeset .download > .admonition-title {
+.md-typeset .download > .admonition-title,
+.md-typeset .zip > .admonition-title,
+.md-typeset .file > .admonition-title,
+.md-typeset .guide > .admonition-title {
   background-color: transparent;
 }
 
-.md-typeset .download > .admonition-title::before {
+.md-typeset .download > .admonition-title::before,
+.md-typeset .zip > .admonition-title::before,
+.md-typeset .file > .admonition-title::before,
+.md-typeset .guide > .admonition-title::before {
   background-color: var(--md-accent-fg-color);
+}
+
+.md-typeset .download > .admonition-title::before {
   -webkit-mask-image: var(--md-admonition-icon--download);
   mask-image: var(--md-admonition-icon--download);
+}
+
+.md-typeset .zip > .admonition-title::before {
+  -webkit-mask-image: var(--md-admonition-icon--zip);
+  mask-image: var(--md-admonition-icon--zip);
+}
+
+.md-typeset .file > .admonition-title::before {
+  -webkit-mask-image: var(--md-admonition-icon--file);
+  mask-image: var(--md-admonition-icon--file);
+}
+
+.md-typeset .guide > .admonition-title::before {
+  -webkit-mask-image: var(--md-admonition-icon--guide);
+  mask-image: var(--md-admonition-icon--guide);
 }
 
 /* Custom "video" admonition (Demo expanders on Welcome) */

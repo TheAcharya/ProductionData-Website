@@ -35,7 +35,7 @@ In `Automatic` mode, export begins as soon as a project is received. In `Manual`
 !!! info "Info"
     If [Include Screenshots in Role Inventory](/user-guide/general/#include-screenshots-in-role-inventory) is on and **Production Data** cannot read the original or proxy media, it will ask you to `Choose Media Folder` before writing the Excel workbook — see [Choose Media Folder](#choose-media-folder).
 
-[:octicons-paper-airplane-24: Creating Excel Spreadsheet](/in-action/creating-excel-spreadsheet/){ .md-button .md-button--primary }
+!!! guide "[Creating Excel Spreadsheet](/in-action/creating-excel-spreadsheet/)"
 
 ## Choose Media Folder
 
