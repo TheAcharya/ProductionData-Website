@@ -101,26 +101,6 @@ toggle.name = "Switch to dark mode"
 [project.extra]
 generator = false
 
-[[project.extra.social]]
-icon = "fontawesome/brands/apple"
-link = "https://apps.apple.com/app/production-data/id6788936506"
-name = "Mac App Store"
-
-[[project.extra.social]]
-icon = "fontawesome/brands/github"
-link = "https://github.com/sponsors/TheAcharya"
-name = "Sponsor"
-
-[[project.extra.social]]
-icon = "fontawesome/brands/bluesky"
-link = "https://bsky.app/profile/vigneswaranrajkumar.com"
-name = "Vigneswaran Rajkumar"
-
-[[project.extra.social]]
-icon = "fontawesome/brands/bluesky"
-link = "https://bsky.app/profile/theacharya.co"
-name = "The Acharya"
-
 [project.markdown_extensions]
 abbr = {}
 admonition = {}
