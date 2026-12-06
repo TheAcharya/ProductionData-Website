@@ -257,10 +257,40 @@
   -webkit-overflow-scrolling: touch;
 }
 
+.the-acharya-app-switcher__brand {
+  display: block;
+  margin: 0.45rem 0.65rem 0.28rem;
+  padding: 0;
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  color: var(--md-default-fg-color--light);
+  transition: color 125ms;
+}
+
+.the-acharya-app-switcher__brand:hover,
+.the-acharya-app-switcher__brand:focus-visible {
+  color: var(--md-accent-fg-color);
+  outline: none;
+}
+
+.the-acharya-app-switcher__divider {
+  height: 1px;
+  margin: 0.2rem 0.55rem 0.15rem;
+  background: color-mix(
+    in srgb,
+    var(--md-default-fg-color) 14%,
+    transparent
+  );
+}
+
 .the-acharya-app-switcher__list {
   list-style: none;
   margin: 0;
-  padding: 0.35rem;
+  padding: 0.2rem 0.35rem 0.35rem;
 }
 
 .the-acharya-app-switcher__link {

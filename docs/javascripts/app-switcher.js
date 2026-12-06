@@ -4,6 +4,7 @@
 (function () {
   var ROOT_ID = "the-acharya-app-switcher";
   var LABEL = "The Acharya Technology";
+  var BRAND_URL = "https://tech.theacharya.co/";
 
   /* Keep this list identical across all five websites.
      Blurbs follow the App Store subtitle limit: max 30 characters
@@ -61,7 +62,7 @@
       return window.__ACHARYA_SITE__;
     }
     var host = (location.hostname || "").toLowerCase();
-    if (host.indexOf("shotdata") !== -1) return "production-data";
+    if (host.indexOf("shotdata") !== -1) return "shot-data";
     if (host.indexOf("productiondata") !== -1) return "production-data";
     if (host.indexOf("markerdata") !== -1) return "marker-data";
     if (host.indexOf("reentry") !== -1) return "reentry-pro";
@@ -87,6 +88,18 @@
     panel.setAttribute("role", "menu");
     panel.setAttribute("aria-label", LABEL);
     panel.hidden = true;
+
+    var brand = document.createElement("a");
+    brand.className = "the-acharya-app-switcher__brand";
+    brand.href = BRAND_URL;
+    brand.target = "_blank";
+    brand.rel = "noopener noreferrer";
+    brand.textContent = LABEL;
+
+    var divider = document.createElement("div");
+    divider.className = "the-acharya-app-switcher__divider";
+    divider.setAttribute("role", "separator");
+    divider.setAttribute("aria-hidden", "true");
 
     var list = document.createElement("ul");
     list.className = "the-acharya-app-switcher__list";
@@ -135,6 +148,8 @@
       list.appendChild(li);
     });
 
+    panel.appendChild(brand);
+    panel.appendChild(divider);
     panel.appendChild(list);
 
     var button = document.createElement("button");
