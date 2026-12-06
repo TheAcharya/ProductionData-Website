@@ -12,11 +12,6 @@ site_dir = "site"
 extra_css = ["stylesheets/extra.css"]
 extra_javascript = ["javascripts/videojs.js", "javascripts/app-switcher.js"]
 
-exclude_docs = """
-retype.yml
-*.yml
-"""
-
 not_in_nav = """
 additional-credits.md
 license.md
