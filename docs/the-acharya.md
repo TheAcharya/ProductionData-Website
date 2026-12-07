@@ -4,9 +4,6 @@ icon: octicons/star-24
 ---
 
 ![The Acharya](/static/the-acharya-black.png#only-light)
-/// caption
-///
-
 ![The Acharya](/static/the-acharya-white.png#only-dark)
 /// caption
 ///
@@ -16,9 +13,6 @@ The Acharya is an independent production company based in Singapore founded by [
 While we do not specialise exclusively in software development, our passion lies in the collaborative creation of solutions to augment production workflows and address industry challenges. Embracing an ethos of openness, we actively advocate for the open-source ethos, rendering our tools and libraries accessible to all.
 
 ![Vigneswaran Rajkumar](/static/vr-logo-black.png#only-light){ width="72" }
-/// caption
-///
-
 ![Vigneswaran Rajkumar](/static/vr-logo-white.png#only-dark){ width="72" }
 /// caption
 ///
