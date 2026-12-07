@@ -1,2 +1,2 @@
-# Pinned for local scripts and CI. Bump deliberately.
-zensical==0.1.5
+# Always install the latest Zensical from PyPI (local scripts + CI).
+zensical

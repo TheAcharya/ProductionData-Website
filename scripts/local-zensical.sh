@@ -144,16 +144,16 @@ ensure_venv() {
   py="$(get_build_python_bin "$build")"
   req_hash="$(/usr/bin/shasum -a 256 "$root/$ZENSICAL_REQUIREMENTS" | awk '{print $1}')"
 
-  if [ -x "$venv/bin/zensical" ] && [ -f "$marker" ] && [ "$(cat "$marker")" = "$req_hash" ]; then
-    print_status "Zensical venv already ready"
-    return 0
+  if [ ! -x "$venv/bin/zensical" ] || [ ! -f "$marker" ] || [ "$(cat "$marker")" != "$req_hash" ]; then
+    print_status "Creating venv and installing Zensical..."
+    rm -rf "$venv"
+    "$py" -m venv "$venv"
+    "$venv/bin/pip" install --upgrade "pip==${PIP_VERSION}" --cache-dir "$build/pip-cache" >/dev/null
+  else
+    print_status "Upgrading Zensical to the latest release..."
   fi
 
-  print_status "Creating venv and installing Zensical..."
-  rm -rf "$venv"
-  "$py" -m venv "$venv"
-  "$venv/bin/pip" install --upgrade "pip==${PIP_VERSION}" --cache-dir "$build/pip-cache" >/dev/null
-  "$venv/bin/pip" install -r "$root/$ZENSICAL_REQUIREMENTS" --cache-dir "$build/pip-cache"
+  "$venv/bin/pip" install -U -r "$root/$ZENSICAL_REQUIREMENTS" --cache-dir "$build/pip-cache"
   echo "$req_hash" >"$marker"
   print_success "Installed: $("$venv/bin/zensical" --version 2>/dev/null || echo zensical)"
 }

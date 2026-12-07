@@ -26,7 +26,7 @@ jobs:
           cache-dependency-path: requirements-zensical.txt
 
       - name: Install Zensical
-        run: pip install -r requirements-zensical.txt
+        run: pip install -U -r requirements-zensical.txt
 
       - name: Build site
         run: zensical build

@@ -17,7 +17,7 @@ Ephemeral preview/build for this docs site. Nothing is installed system-wide.
 This will:
 
 1. Download standalone CPython into `.build/python/`
-2. Create `.build/venv/` and install pinned `zensical` from `requirements-zensical.txt`
+2. Create `.build/venv/` and install the latest `zensical` from `requirements-zensical.txt`
 3. Serve the site (default `http://127.0.0.1:8000`)
 
 ## Commands
@@ -40,4 +40,4 @@ docs/             # Markdown source (shared with legacy ReType until cutover)
 
 ## CI alignment
 
-GitHub Actions uses `actions/setup-python` with the same `requirements-zensical.txt` pin and publishes `site/` to the `zensical` branch.
+GitHub Actions uses `actions/setup-python` with `requirements-zensical.txt` (latest Zensical) and publishes `site/` to the `zensical` branch.
