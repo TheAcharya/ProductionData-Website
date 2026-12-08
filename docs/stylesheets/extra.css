@@ -39,7 +39,9 @@
 
 .md-typeset figcaption {
   font-size: 0.7rem;
+  max-width: 100%; /* override Zensical/Material 24rem cap */
   margin-top: 0.5em;
+  margin-inline: auto;
 }
 
 .md-typeset__table {
