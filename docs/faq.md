@@ -92,7 +92,7 @@ For these reasons, the existing drag-and-drop approach is considered the most se
 
 ## Does Production Data support Intel-based Macs?
 
-No. **Production Data** is built and optimised exclusively for Apple Silicon.
+No. **Production Data** is built and optimised exclusively for Apple silicon.
 
 ## Why is Production Data only available on the latest macOS versions?
 
@@ -110,7 +110,7 @@ As an independent developer, we have elected to support the current major releas
 
 Put simply, **Marker Data** is oriented towards ongoing, collaborative database workflows, while **Production Data** is oriented towards producing a self-contained, shareable report. Both applications are built on open-source parsing foundations, and depending on your workflow, they can be used independently or alongside one another.
 
-## Was AI and LLMs used in the development of Production Data?
+## Were AI and LLMs used in the development of Production Data?
 
 Yes, though the extent varied across different parts of the application. The underlying engine, [OpenFCPXMLKit](https://github.com/TheAcharya/OpenFCPXMLKit), which handles the parsing and reporting logic that powers **Production Data**, was developed with substantial assistance from various large language models throughout its creation.
 
