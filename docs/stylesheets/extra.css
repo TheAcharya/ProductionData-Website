@@ -1,4 +1,8 @@
-/* Brand colour #64cf7e (primary + accent) */
+/* ============================================================================
+   Brand
+   ============================================================================ */
+
+/* Primary + accent #64cf7e */
 :root > * {
   --md-primary-fg-color: #64cf7e;
   --md-primary-fg-color--light: #9edfb0;
@@ -7,7 +11,14 @@
   --md-accent-fg-color--transparent: #64cf7e1a;
 }
 
-/* Larger site name + logo in header */
+/* ============================================================================
+   Site chrome & content
+   ============================================================================ */
+
+/* --------------------------------------------------------------------------
+   Header & drawer logo / title
+   -------------------------------------------------------------------------- */
+
 .md-header__button.md-logo img,
 .md-header__button.md-logo svg {
   height: 1.8rem;
@@ -22,13 +33,15 @@
   height: 2.2rem;
 }
 
-/* Smaller image captions (Zensical figures) */
+/* --------------------------------------------------------------------------
+   Content — figures, tables, Video.js
+   -------------------------------------------------------------------------- */
+
 .md-typeset figcaption {
   font-size: 0.7rem;
   margin-top: 0.5em;
 }
 
-/* Full-width Markdown tables */
 .md-typeset__table {
   width: 100%;
 }
@@ -38,7 +51,6 @@
   width: 100%;
 }
 
-
 /* Stock Video.js layout only — no custom skin */
 .md-typeset .video-js {
   width: 100%;
@@ -46,7 +58,10 @@
   margin: 0.5rem 0 1rem;
 }
 
-/* Compact branded callouts (Welcome download, press kit, see-also) */
+/* --------------------------------------------------------------------------
+   Admonitions — download / zip / file / guide / video
+   -------------------------------------------------------------------------- */
+
 .md-typeset .admonition.download,
 .md-typeset .admonition.zip,
 .md-typeset .admonition.file,
@@ -88,7 +103,7 @@
   mask-image: var(--md-admonition-icon--guide);
 }
 
-/* Custom "video" admonition (Demo expanders on Welcome) */
+/* Demo expanders on Welcome */
 .md-typeset .admonition.video,
 .md-typeset details.video {
   border-color: var(--md-accent-fg-color);
@@ -106,14 +121,20 @@
   mask-image: var(--md-admonition-icon--video);
 }
 
-/* Keep Disclaimers in nav sequence for footer Previous/Next, hide from sidebar */
+/* --------------------------------------------------------------------------
+   Navigation — keep Disclaimers in footer Previous/Next, hide from sidebar
+   -------------------------------------------------------------------------- */
+
 .md-nav--primary .md-nav__item:has(> a.md-nav__link[href$="/disclaimers/"]),
 .md-nav--primary .md-nav__item:has(> a.md-nav__link[href$="disclaimers/"]) {
   display: none;
 }
 
+/* --------------------------------------------------------------------------
+   Badges (ReType [!badge] → Zensical)
+   Soft tint in light mode; solid fill stays readable in dark/slate
+   -------------------------------------------------------------------------- */
 
-/* Inline badges (ReType [!badge] → Zensical) */
 .md-typeset .md-badge {
   display: inline-flex;
   align-items: center;
@@ -133,7 +154,6 @@
   background-color: var(--md-primary-fg-color);
 }
 
-/* Soft tint in light mode; solid fill stays readable in dark/slate */
 [data-md-color-scheme="default"] .md-typeset .md-badge {
   color: var(--md-primary-fg-color);
   background-color: color-mix(in srgb, var(--md-primary-fg-color) 16%, transparent);
@@ -147,9 +167,13 @@
   box-shadow: 0 0 0 1px color-mix(in srgb, #fff 12%, transparent);
 }
 
-/* The Acharya Technology apps switcher — matched to Zensical .md-top controls.
-   z-index 1 stays under .md-sidebar--secondary / .md-top (2) so mobile
-   “On this page” never opens beneath the FAB. */
+/* --------------------------------------------------------------------------
+   The Acharya Technology — apps switcher
+   Matched to Zensical .md-top controls. z-index 1 stays under
+   .md-sidebar--secondary / .md-top (2) so mobile “On this page”
+   never opens beneath the FAB.
+   -------------------------------------------------------------------------- */
+
 .the-acharya-app-switcher {
   position: fixed;
   right: 0.8rem;
@@ -163,7 +187,6 @@
   pointer-events: none;
 }
 
-/* Hide while the mobile TOC sheet is open */
 @media screen and (max-width: 59.984375em) {
   body:has(.md-sidebar--secondary [type="checkbox"]:checked) .the-acharya-app-switcher {
     visibility: hidden;
