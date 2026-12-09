@@ -4,7 +4,7 @@ icon: octicons/gear-24
 ---
 # General Settings
 
-![General Settings](/assets/pd-general-settings.png)
+![](/assets/pd-general-settings.png)
 /// caption
 General Settings
 ///

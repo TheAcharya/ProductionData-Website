@@ -14,7 +14,7 @@ social:
 
 ## Configuration Setup
 
-![Create Configuration for Excel](/assets/pd-create-excel-spreadsheet-01.gif)
+![](/assets/pd-create-excel-spreadsheet-01.gif)
 /// caption
 Create Configuration for Excel
 ///

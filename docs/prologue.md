@@ -6,7 +6,7 @@ icon: octicons/goal-24
 
 ## Offer Weapon
 
-![The heptapods' weapon meant tool, a gift freely given. Similarly, Production Data is built upon an open, freely given framework, offered to the editorial community.](assets/arrival_01.gif)
+![](assets/arrival_01.gif)
 /// caption
 The heptapods' weapon meant tool, a gift freely given. Similarly, Production Data is built upon an open, freely given framework, offered to the editorial community.
 ///

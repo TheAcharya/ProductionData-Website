@@ -79,22 +79,22 @@ The lightweight spreadsheet creation application crafted for [Final Cut Pro](htt
 
 ## Screenshot
 
-![Main Extract Window](/assets/pd-main.png)
+![](/assets/pd-main.png)
 /// caption
 Main Extract Window
 ///
 
-![General Settings](/assets/pd-general-settings.png)
+![](/assets/pd-general-settings.png)
 /// caption
 General Settings
 ///
 
-![Roles](/assets/pd-roles-settings.png)
+![](/assets/pd-roles-settings.png)
 /// caption
 Roles
 ///
 
-![Configuration Settings](/assets/pd-configuration-settings.png)
+![](/assets/pd-configuration-settings.png)
 /// caption
 Configuration Settings
 ///

@@ -12,7 +12,7 @@ Notwithstanding this emphasis on user-friendly design, this website stands ready
 
 ## Install
 
-![Production Data's Mac App Store Page](/assets/pd-install.png)
+![](/assets/pd-install.png)
 /// caption
 Production Data's Mac App Store Page
 ///
@@ -32,7 +32,7 @@ Production Data's Mac App Store Page
 
 It is imperative to review Production Data’s Onboarding information and instructions to familiarise yourself with its key features and perform necessary initial steps before using the application.
 
-![Production Data's Onboarding Screen](/assets/pd-onboarding.gif)
+![](/assets/pd-onboarding.gif)
 /// caption
 Production Data's Onboarding Screen
 ///

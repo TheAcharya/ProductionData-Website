@@ -19,7 +19,7 @@ This opens the Logs folder in Finder and writes a current snapshot of applicatio
 
 ## Failed to export completely
 
-![Failed to export completely](/assets/pd-troubleshooting_01.png)
+![](/assets/pd-troubleshooting_01.png)
 /// caption
 Failed to export completely
 ///

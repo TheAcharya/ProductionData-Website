@@ -14,7 +14,7 @@ social:
 
 ## Configuration Setup
 
-![Create Configuration for Excel](/assets/pd-include-screenshots-01.gif)
+![](/assets/pd-include-screenshots-01.gif)
 /// caption
 Create Configuration for Excel
 ///

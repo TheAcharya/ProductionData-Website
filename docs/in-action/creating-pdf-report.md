@@ -14,7 +14,7 @@ social:
 
 ## Configuration Setup
 
-![Create Configuration for PDF](/assets/pd-create-pdf-report-01.gif)
+![](/assets/pd-create-pdf-report-01.gif)
 /// caption
 Create Configuration for PDF
 ///

@@ -4,7 +4,7 @@ icon: octicons/list-unordered-24
 ---
 # Roles
 
-![Roles Settings](/assets/pd-roles-settings.png)
+![](/assets/pd-roles-settings.png)
 /// caption
 Roles Settings
 ///
@@ -18,7 +18,7 @@ Drop an `.fcpxml` or `.fcpxmld` file onto Roles, or drag a timeline / compound c
 
 ## Video and Audio Tabs
 
-![Video and Audio Tabs](/assets/pd-roles-settings-01.gif)
+![](/assets/pd-roles-settings-01.gif)
 /// caption
 Video and Audio Tabs
 ///

@@ -8,7 +8,7 @@ Those of us who have been in the industry long enough would recall [Legacy Final
 
 In that era, editors could export structured film lists from a timeline — cut events, optical effects, transitions, filter effects, and motion effects, together with their position on the timeline — for conforming, collaborating with lab and post teams, or sharing edit information with clients. Once a sequence was prepared for export, the dialog let you choose list format, the video track to base the list on, and which items to include — as PDF for easy reading and printing, or as XML for exchange with other software in the post-production pipeline.
 
-![Export Film Lists](/assets/fcp7-01.png)
+![](/assets/fcp7-01.png)
 /// caption
 Export Film Lists
 ///
