@@ -1,8 +1,8 @@
 ---
-title: "License"
+title: "Licence"
 icon: octicons/law-24
 ---
-# Production Data End User License Agreement
+# Production Data End User Licence Agreement
 
 Copyright (c) 2026 The Acharya
 
@@ -65,4 +65,4 @@ Feel free to reach out if you have any questions or issues with the downloaded s
 
 ---
 
-Last updated: 11th July 2026
+Last updated: 10th December 2026

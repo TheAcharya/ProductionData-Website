@@ -6,7 +6,7 @@ site_name = "Production Data"
 site_url = "http://productiondata.theacharya.co"
 site_description = "Production Data allows users to export Excel production reports from Final Cut Pro timelines."
 site_author = "The Acharya"
-copyright = '&copy; Copyright 2027 <a href="https://tech.theacharya.co">The Acharya</a>. All rights reserved. · <a href="/license/">License</a>'
+copyright = '&copy; Copyright 2027 <a href="https://tech.theacharya.co">The Acharya</a>. All rights reserved. · <a href="/licence/">Licence</a>'
 docs_dir = "docs"
 site_dir = "site"
 extra_css = ["stylesheets/extra.css"]
