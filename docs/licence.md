@@ -4,7 +4,7 @@ icon: octicons/law-24
 ---
 # Production Data End User Licence Agreement
 
-Copyright (c) 2026 The Acharya
+Copyright (c) 2027 The Acharya
 
 ## Production Data
 
