@@ -57,7 +57,7 @@
     // {
     //   id: "reentry-pro",
     //   name: "ReEntry Pro",
-    //   blurb: "ReEntry for Final Cut Pro",
+    //   blurb: "Advanced Batch Renamer for FCP",
     //   url: "https://reentrypro.theacharya.co",
     //   icon: "https://reentrypro.theacharya.co/static/logo.png",
     // },
