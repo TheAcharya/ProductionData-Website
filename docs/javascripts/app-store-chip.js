@@ -17,6 +17,8 @@
   function buildSource() {
     var a = document.createElement("a");
     a.href = APP.url;
+    a.target = "_blank";
+    a.rel = "noopener noreferrer";
     a.title = "Go to App Store";
     a.className = "md-source";
 
