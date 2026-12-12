@@ -133,6 +133,13 @@ auto = true
 auto_caption = true
 
 # Shared front matter per docs/ folder (e.g. social card image)
+# Open absolute http(s) links in a new tab; leave relative/internal links same-tab
+[project.plugins.privacy]
+assets = false
+links = true
+links_attr_map = { target = "_blank" }
+links_noopener = true
+
 [project.plugins.meta]
 
 # Open Graph / Twitter link-preview cards
