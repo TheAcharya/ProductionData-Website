@@ -39,7 +39,7 @@ Sheets
 
 On the [Sheets](/user-guide/general/#sheets) tab, choose which worksheets appear in both the Excel workbook and the PDF report:
 
-- Turn on `Full Report` to enable every optional sheet at once, **or**
+- Turn on `Full Report` to enable every optional sheet at once, or
 - Enable sheets individually — for example `Markers`, `Keywords`, `Titles & Generators`, `Summary`, or `Media Summary`
 
 A summary of enabled sheets is also shown in the status bar on [Extract](/user-guide/extract).
@@ -70,4 +70,4 @@ Your browser does not support the video tag.
     PDF export is experimental and optimised for A4 landscape. For the complete dataset and full column control, use the accompanying Excel (`.xlsx`) workbook.
 
 !!! warning "Warning"
-    On large or complex timelines — especially with `Full Report` enabled — the PDF can run to **a thousand pages, and sometimes several thousand or more**. Preview can take a very long time to open, or the file can be impractical to use. Leave `Create PDF Report` off for those jobs.
+    On large or complex timelines — especially with `Full Report` enabled — the PDF can run to a thousand pages, and sometimes several thousand or more. Preview can take a very long time to open, or the file can be impractical to use. Leave `Create PDF Report` off for those jobs.

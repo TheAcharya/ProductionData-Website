@@ -39,7 +39,7 @@ Sheets
 
 On the [Sheets](/user-guide/general/#sheets) tab, choose which worksheets appear in the Excel workbook (`.xlsx`):
 
-- Turn on `Full Report` to enable every optional sheet at once, **or**
+- Turn on `Full Report` to enable every optional sheet at once, or
 - Enable sheets individually — for example `Markers`, `Keywords`, `Titles & Generators`, `Summary`, or `Media Summary`
 
 A summary of enabled sheets is also shown in the status bar on [Extract](/user-guide/extract).

@@ -56,9 +56,9 @@ This is expected behaviour rather than a fault. `Clip Duration` reports the port
 
 ## Why does Speed Change Effects list the same clip more than once?
 
-This is expected behaviour rather than a fault. `Speed Change Effects` writes **one row per timeline usage**. If the same retimed source appears several times on the timeline, each usage is listed separately, with speed as media span divided by timeline span.
+This is expected behaviour rather than a fault. `Speed Change Effects` writes one row per timeline usage. If the same retimed source appears several times on the timeline, each usage is listed separately, with speed as media span divided by timeline span.
 
-Each of those rows also carries a Role ▸ Subrole (the same style as Video & Audio Effects — typically **Video**, or **Dialogue** for audio-only hosts). Disabling that role on the [Roles](/user-guide/roles) panel therefore omits the matching Speed Change Effects rows as well.
+Each of those rows also carries a Role ▸ Subrole (the same style as Video & Audio Effects — typically `Video`, or `Dialogue` for audio-only hosts). Disabling that role on the [Roles](/user-guide/roles) panel therefore omits the matching Speed Change Effects rows as well.
 
 See also [Why does disabling a role affect other sheets too?](#why-does-disabling-a-role-affect-other-sheets-too).
 
@@ -72,9 +72,9 @@ See also [Troubleshooting › Production Data appears hung while loading FCPXML 
 
 ## Why does disabling a role affect other sheets too?
 
-Disabling a role on the [Roles](/user-guide/roles) panel does not only affect Role Inventory. Matching Role ▸ Subrole rows are also omitted from the other **role-bearing** sheets — Markers, Keywords, Titles & Generators, Video & Audio Effects, Speed Change Effects, and Summary. This is expected: the same role filter is applied across every role-bearing sheet, so a disabled dialogue or VFX role does not linger on those worksheets.
+Disabling a role on the [Roles](/user-guide/roles) panel does not only affect Role Inventory. Matching Role ▸ Subrole rows are also omitted from the other role-bearing sheets — Markers, Keywords, Titles & Generators, Video & Audio Effects, Speed Change Effects, and Summary. This is expected: the same role filter is applied across every role-bearing sheet, so a disabled dialogue or VFX role does not linger on those worksheets.
 
-Role exclusion affects **role-bearing sheets only**. `Transitions`, `Non-Standard Effects & Templates`, and `Media Summary` are not filtered by disabled roles.
+Role exclusion affects role-bearing sheets only. `Transitions`, `Non-Standard Effects & Templates`, and `Media Summary` are not filtered by disabled roles.
 
 Long role names may appear truncated on per-role Excel inventory tabs (Excel’s 31-character sheet-name limit). Disabling that truncated Roles entry still omits the matching full-length Role ▸ Subrole rows on Selected Roles Inventory and the other role-bearing sheets. On Video & Audio Effects, exclusion also matches full inventory Role ▸ Subrole names, bare main-role fields, and raw Final Cut Pro role ids.
 

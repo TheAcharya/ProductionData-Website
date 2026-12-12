@@ -28,8 +28,8 @@ Each export is saved within a subfolder inside your chosen export destination. I
 
 Select your desired Export Mode.
 
-- **Automatic** <span class="md-badge">Default</span>
-- **Manual**
+- `Automatic` <span class="md-badge">Default</span>
+- `Manual`
 
 In `Automatic` mode, **Production Data** begins the export as soon as a project is received. In `Manual` mode, the project is queued on [Extract](/user-guide/extract) and you confirm the export with `Start Export` when you are ready.
 
@@ -49,10 +49,10 @@ The current mode is shown as a badge on [Extract](/user-guide/extract). You can 
 
 Select your desired Timecode Format.
 
-- **HH:MM:SS:FF** <span class="md-badge">Default</span>
-- **Frames**
-- **Feet+Frames**
-- **HH:MM:SS**
+- `HH:MM:SS:FF` <span class="md-badge">Default</span>
+- `Frames`
+- `Feet+Frames`
+- `HH:MM:SS`
 
 This setting controls how timeline time values appear in the Excel workbook.
 
@@ -103,13 +103,13 @@ A Final Cut Pro library (`.fcpbundle`) is accepted as a file or a folder. A libr
 
 Screenshots work for most common video files this Mac can decode (via AVFoundation) — not every format. They are reliable for typical Final Cut Pro library media when the files are on disk and reachable.
 
-**Typically supported**
+Typically supported
 
 - ProRes, H.264/AVC, and HEVC/H.265 in `.mov`, `.mp4`, and `.m4v`
 - Many camera originals Final Cut Pro uses day to day
 - Still images (PNG, JPEG, and similar) — the image file itself is used; `Source In` time is ignored
 
-**Often blank**
+Often blank
 
 - Missing or offline media (the path does not resolve on this Mac)
 - Codecs this Mac cannot decode
@@ -155,7 +155,7 @@ To produce a different PDF layout or column set, switch to or update the appropr
     PDF export is experimental and optimised for A4 landscape. Tables paginate across pages and cell text may truncate. The Row column is included by default for traceability; exclude it the same way as in Excel. Matching sheet pages share a tint. For the complete dataset and column options, use the accompanying Excel (`.xlsx`) report.
 
 !!! warning "Warning"
-    On large or complex timelines — especially with `Full Report` enabled — the PDF can run to **a thousand pages, and sometimes several thousand or more**. Preview can take a very long time to open, or the file can be impractical to use. Leave `Create PDF Report` off for those jobs.
+    On large or complex timelines — especially with `Full Report` enabled — the PDF can run to a thousand pages, and sometimes several thousand or more. Preview can take a very long time to open, or the file can be impractical to use. Leave `Create PDF Report` off for those jobs.
 
 !!! guide "[Creating PDF Report](/in-action/creating-pdf-report/)"
 
@@ -176,16 +176,16 @@ Turning `Full Report` on enables every optional sheet below. Turning it off allo
 
 ### Report Sheets
 
-- **Selected Roles Inventory** <span class="md-badge">Default</span>
-- **Markers**
-- **Keywords**
-- **Titles & Generators**
-- **Transitions**
-- **Non-Standard Effects & Templates**
-- **Video & Audio Effects**
-- **Speed Change Effects**
-- **Summary**
-- **Media Summary**
+- `Selected Roles Inventory` <span class="md-badge">Default</span>
+- `Markers`
+- `Keywords`
+- `Titles & Generators`
+- `Transitions`
+- `Non-Standard Effects & Templates`
+- `Video & Audio Effects`
+- `Speed Change Effects`
+- `Summary`
+- `Media Summary`
 
 A summary of enabled sheets is also shown in the status bar on [Extract](/user-guide/extract).
 
@@ -259,9 +259,9 @@ Notifications
 **Production Data** seamlessly integrates with the native macOS Notifications framework, delivering timely alerts upon the successful completion of tasks.
 
 Select your desired Notification Frequency.
-- **Never**
-- **When Export Finishes** <span class="md-badge">Default</span>
-- **Each Report Step**
+- `Never`
+- `When Export Finishes` <span class="md-badge">Default</span>
+- `Each Report Step`
 
 !!! info "Info"
     `Each Report Step` notifies you as each enabled report sheet is built and when the spreadsheet is saved, followed by a notification when the export finishes. The number of notifications depends on which sheets you have enabled under `Sheets`.
