@@ -30,10 +30,10 @@ In `Automatic` mode, export begins as soon as a project is received. In `Manual`
     **Production Data** processes one FCPXML project per action. If multiple items are offered at once, only the first item is used.
 
 !!! info "Info"
-    On large or complex timelines, `Loading roles…` can remain on screen for a long time. The Dock progress ring appears only during the later export, not while roles are loading. See [Production Data appears hung while loading FCPXML / Roles take a long time](/troubleshooting#production-data-appears-hung-while-loading-fcpxml-roles-take-a-long-time).
+    On large or complex timelines, `Loading roles…` can remain on screen for a long time. The Dock progress ring appears only during the later export, not while roles are loading. See also [Troubleshooting › Production Data appears hung while loading FCPXML / Roles take a long time](/troubleshooting#production-data-appears-hung-while-loading-fcpxml-roles-take-a-long-time).
 
 !!! info "Info"
-    If [Include Screenshots in Role Inventory](/user-guide/general/#include-screenshots-in-role-inventory) is on and **Production Data** cannot read the original or proxy media, it will ask you to `Choose Media Folder` before writing the Excel workbook — see [Choose Media Folder](#choose-media-folder).
+    If [Include Screenshots in Role Inventory](/user-guide/general/#include-screenshots-in-role-inventory) is on and **Production Data** cannot read the original or proxy media, it will ask you to `Choose Media Folder` before writing the Excel workbook — see also [Choose Media Folder](#choose-media-folder).
 
 !!! guide "[Creating Excel Spreadsheet](/in-action/creating-excel-spreadsheet/)"
 
@@ -53,7 +53,7 @@ After you grant original media, the same panel may appear again for unread proxy
 If remaining files still cannot be read, **Production Data** offers `Choose Another Folder`, `Continue Without Remaining Screenshots`, or `Cancel Export`. Leftover cells stay blank if you continue, and those rows are left out of the `Screenshots` folder; the rest of the workbook still exports. Cancelling the first `Choose Media Folder` prompt cancels that export. Closing the follow-up proxy prompt offers the same three choices.
 
 !!! info "Info"
-    The [Export Folder](/user-guide/general/#export-destination) bookmark does not automatically cover source media. A media-folder grant is session-only for that export and is not saved under [General](/user-guide/general). A `.fcpbundle` may only *reference* external media — if screenshots stay blank, grant the actual original or proxy folder. See [Include Screenshots in Role Inventory](/user-guide/general/#include-screenshots-in-role-inventory) and [Troubleshooting](/troubleshooting#choose-media-folder-grant-access-appeared-during-export).
+    The [Export Folder](/user-guide/general/#export-destination) bookmark does not automatically cover source media. A media-folder grant is session-only for that export and is not saved under [General](/user-guide/general). A `.fcpbundle` may only *reference* external media — if screenshots stay blank, grant the actual original or proxy folder. See also [General › Include Screenshots in Role Inventory](/user-guide/general/#include-screenshots-in-role-inventory) and [Troubleshooting](/troubleshooting#choose-media-folder-grant-access-appeared-during-export).
 
 ## Excel Sample Sheets
 

@@ -72,4 +72,4 @@ Your browser does not support the video tag.
 6. **Production Data** will create an Excel workbook (`.xlsx`) in your Export Destination, with `Source In` frame grabs in the Role Inventory `Screenshot` column and full-frame PNGs in a `Screenshots` folder beside the workbook.
 
 !!! info "Info"
-    Titles, generators, and audio-only rows leave the Screenshot cell blank and are left out of the `Screenshots` folder. If media cannot be read after you grant access — or you continue without remaining screenshots — leftover cells stay blank and those rows are left out of the folder. The rest of the workbook still exports. See [Include Screenshots in Role Inventory](/user-guide/general/#include-screenshots-in-role-inventory).
+    Titles, generators, and audio-only rows leave the Screenshot cell blank and are left out of the `Screenshots` folder. If media cannot be read after you grant access — or you continue without remaining screenshots — leftover cells stay blank and those rows are left out of the folder. The rest of the workbook still exports. See also [General › Include Screenshots in Role Inventory](/user-guide/general/#include-screenshots-in-role-inventory).

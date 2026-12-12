@@ -14,7 +14,7 @@ Roles Settings
 Drop an `.fcpxml` or `.fcpxmld` file onto Roles, or drag a timeline / compound clip from Final Cut Pro. Tables appear only after a project has been loaded. While that runs, the footer shows a green progress ring and `Loading roles…` — on large or complex timelines this can take a long time.
 
 !!! info "Info"
-    That first pass only builds the roles list. Starting the export then walks the project again to write Excel, and PDF if enabled. See [Production Data appears hung while loading FCPXML / Roles take a long time](/troubleshooting#production-data-appears-hung-while-loading-fcpxml-roles-take-a-long-time).
+    That first pass only builds the roles list. Starting the export then walks the project again to write Excel, and PDF if enabled. See also [Troubleshooting › Production Data appears hung while loading FCPXML / Roles take a long time](/troubleshooting#production-data-appears-hung-while-loading-fcpxml-roles-take-a-long-time).
 
 ## Video and Audio Tabs
 

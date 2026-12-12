@@ -60,7 +60,7 @@ This is expected behaviour rather than a fault. `Speed Change Effects` writes **
 
 Each of those rows also carries a Role ▸ Subrole (the same style as Video & Audio Effects — typically **Video**, or **Dialogue** for audio-only hosts). Disabling that role on the [Roles](/user-guide/roles) panel therefore omits the matching Speed Change Effects rows as well.
 
-See [Why does disabling a role affect other sheets too?](#why-does-disabling-a-role-affect-other-sheets-too).
+See also [Why does disabling a role affect other sheets too?](#why-does-disabling-a-role-affect-other-sheets-too).
 
 ## Why does loading FCPXML take a long time / appear hung?
 
@@ -68,7 +68,7 @@ On large or complex timelines this is expected rather than a freeze. Watch the [
 
 Leave `Create PDF Report` off for large jobs — the PDF can run to thousands of pages and can be impractical to open in Preview.
 
-See [Production Data appears hung while loading FCPXML / Roles take a long time](/troubleshooting#production-data-appears-hung-while-loading-fcpxml-roles-take-a-long-time).
+See also [Troubleshooting › Production Data appears hung while loading FCPXML / Roles take a long time](/troubleshooting#production-data-appears-hung-while-loading-fcpxml-roles-take-a-long-time).
 
 ## Why does disabling a role affect other sheets too?
 

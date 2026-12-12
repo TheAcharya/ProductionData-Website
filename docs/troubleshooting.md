@@ -38,7 +38,7 @@ You will see this when:
 On [Extract](/user-guide/extract), click the folder control in the footer, or open [General Settings](/user-guide/general) → `File` and choose a destination under `Export Destination`. Select a folder you can write to (for example on your Mac, an external drive, or a mounted network volume). Confirm the footer no longer shows `Please select!` — it should display the folder name — then provide your project again, or press `Start Export` if you are in `Manual` mode.
 
 !!! info "Info"
-    The export folder is remembered with a security-scoped bookmark. **Production Data** does not store a plain file path as the source of truth. If the volume is disconnected later, see [Missing Folder!](#export-folder-shows-missing-folder).
+    The export folder is remembered with a security-scoped bookmark. **Production Data** does not store a plain file path as the source of truth. If the volume is disconnected later, see also [Missing Folder!](#export-folder-shows-missing-folder).
 
 ## Export Folder shows “Missing Folder!”
 
@@ -50,7 +50,7 @@ Reconnect the drive or volume if it was disconnected, then click the folder cont
 
 In `Manual` mode, `Start Export` stays disabled until a valid export folder is selected. Set an `Export Folder` first, then press `Start Export`.
 
-See also [Export Mode](/user-guide/general/#export-mode).
+See also [General › Export Mode](/user-guide/general/#export-mode).
 
 ## The export fails with an alert
 
@@ -97,7 +97,7 @@ To keep large exports manageable:
 
 If the green ring never appears and the application is unresponsive for many minutes, quit **Production Data**, reopen it, and try File → Export XML from Final Cut Pro rather than a timeline drag. If it still never finishes, open the logs (`Help` → `Open Logs`) and contact support with `openfcpxmlkit_log.txt`.
 
-See also [PDF export looks different from Excel or truncates text](#pdf-export-looks-different-from-excel-or-truncates-text) and [Create PDF Report](/user-guide/general/#create-pdf-report).
+See also [PDF export looks different from Excel or truncates text](#pdf-export-looks-different-from-excel-or-truncates-text) and [General › Create PDF Report](/user-guide/general/#create-pdf-report).
 
 ## No audio or video roles found
 
@@ -135,7 +135,7 @@ The rest of the Excel (and optional PDF) report still exports normally. Turn off
 When the sheet is enabled and no referenced media is missing, Excel and PDF keep the headers and show a `No Missing Media` status row — that is expected, not an error.
 
 !!! info "Info"
-    Checking `Distinguish Original and Proxy Media` only splits Missing Original / Missing Proxy columns; it does not grant broader disk access. `No Missing Media` also does not mean Role Inventory screenshots can be embedded — see [Role Inventory screenshots are blank](#role-inventory-screenshots-are-blank).
+    Checking `Distinguish Original and Proxy Media` only splits Missing Original / Missing Proxy columns; it does not grant broader disk access. `No Missing Media` also does not mean Role Inventory screenshots can be embedded — see also [Role Inventory screenshots are blank](#role-inventory-screenshots-are-blank).
 
 ## Install Location Warning
 
@@ -149,7 +149,7 @@ Named configurations must be unique. If a configuration with the same name alrea
 
 Choose a different name. The built-in `Default` configuration cannot be saved as a named file, renamed, or deleted.
 
-See [Configurations](/user-guide/configurations).
+See also [Configurations](/user-guide/configurations).
 
 ## Configurations shows a “Changed” badge
 
@@ -195,7 +195,7 @@ Clean Cache is disabled while an export or roles load is in progress. Wait until
 
 The PDF uses the same active Configuration (sheets, columns, roles, timecode, and filters) — there are no separate PDF-only settings.
 
-See [Create PDF Report](/user-guide/general/#create-pdf-report) and [Production Data appears hung while loading FCPXML / Roles take a long time](#production-data-appears-hung-while-loading-fcpxml-roles-take-a-long-time).
+See also [General › Create PDF Report](/user-guide/general/#create-pdf-report) and [Production Data appears hung while loading FCPXML / Roles take a long time](#production-data-appears-hung-while-loading-fcpxml-roles-take-a-long-time).
 
 ## Protect Sheets — I cannot open the file / where is the password?
 
@@ -222,7 +222,7 @@ If screenshot cells are blank:
 
 Blank cells are expected when media cannot be read after access is granted, when you continue without remaining screenshots, and for titles or audio-only rows. Those rows are also left out of the `Screenshots` folder. This is not an export failure, and the rest of the workbook still exports normally.
 
-See [Include Screenshots in Role Inventory](/user-guide/general/#include-screenshots-in-role-inventory) and [Media Summary lists files as missing](#media-summary-lists-files-as-missing-but-the-media-is-on-disk).
+See also [General › Include Screenshots in Role Inventory](/user-guide/general/#include-screenshots-in-role-inventory) and [Media Summary lists files as missing](#media-summary-lists-files-as-missing-but-the-media-is-on-disk).
 
 ## Choose Media Folder / Grant Access appeared during export
 
@@ -265,7 +265,7 @@ Role exclusion does **not** filter `Transitions`, `Non-Standard Effects & Templa
 
 Long role names may appear truncated on per-role Excel inventory tabs (Excel’s 31-character sheet-name limit). Disabling that truncated Roles entry still omits the matching full-length Role ▸ Subrole rows on Selected Roles Inventory and the other role-bearing sheets. On Video & Audio Effects, exclusion also matches full inventory Role ▸ Subrole names, bare main-role fields, and raw Final Cut Pro role ids.
 
-If you expected a role to remain on Markers, Effects, or Summary, enable it again on the `Video` or `Audio` tab, press `Update Active Configuration` (++cmd+s++), and export once more. See [Roles](/user-guide/roles).
+If you expected a role to remain on Markers, Effects, or Summary, enable it again on the `Video` or `Audio` tab, press `Update Active Configuration` (++cmd+s++), and export once more. See also [Roles](/user-guide/roles).
 
 ## An enabled sheet shows “No … Found” or looks empty
 
@@ -290,7 +290,7 @@ This is not an export failure. Confirm the timeline actually contains the items 
 
 Excel limits worksheet names to 31 characters, so the workbook tab would appear as `Non-Std Effects & Templates`. The Sheets toggle and Extract status bar use the full name `Non-Standard Effects & Templates`. 
 
-See [Sheets](/user-guide/general/#sheets).
+See also [General › Sheets](/user-guide/general/#sheets).
 
 ## Drag and drop from Final Cut Pro does not start an export
 
