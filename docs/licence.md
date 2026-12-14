@@ -33,7 +33,11 @@ The App is provided "as is". To the extent permitted by law, We do not guarantee
 
 ## Liability
 
-To the extent permitted by law, We are not liable for any indirect or consequential loss arising from Your use of the App. Nothing in this Agreement limits liability that cannot be limited under applicable law.
+To the extent permitted by law, We are not liable for any indirect or consequential loss arising from Your use of the App.
+
+You are responsible for keeping backups of Your files, projects, and libraries. To the extent permitted by law, We are not liable for any loss or corruption of data.
+
+Nothing in this Agreement limits liability that cannot be limited under applicable law.
 
 ## Your Data
 
