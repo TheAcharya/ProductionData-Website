@@ -8,15 +8,15 @@ Copyright (c) 2027 The Acharya
 
 ## Production Data
 
-This licence agreement is between you ("You") and The Acharya ("We" or "Us") for the use of Production Data (the "App"). By downloading or using the App, You agree to these terms. If You do not agree, do not use the App.
+This End User Licence Agreement (the "Agreement") is between you ("You") and The Acharya ("We" or "Us") for the use of Production Data (the "App"). By downloading or using the App, You agree to these terms. If You do not agree, do not use the App.
 
 ## Apple Is Not a Party
 
-This Agreement is between You and Us only, not with Apple Inc. We, not Apple, are responsible for the App and its content. Apple has no obligation to provide support or maintenance for the App.
+This Agreement is between You and Us only, and not Apple Inc. We, not Apple, are responsible for the App and its content. Apple has no obligation to provide support or maintenance for the App.
 
 ## Your Licence to Use the App
 
-We grant You a personal, non-transferable licence to use the App on any Apple device You own or control, for Your own personal, non-commercial use, in accordance with Apple's standard usage rules.
+We grant You a personal, non-transferable licence to use the App on any Apple device You own or control, for Your own use, in accordance with Apple's standard usage rules.
 
 You agree not to:
 
@@ -25,7 +25,7 @@ You agree not to:
 
 ## Support
 
-If You need help with the App, contact Us via our support form at https://tech.theacharya.co. We will provide support at Our discretion; Apple has no obligation to do so.
+If You need help with the App, contact Us via Our support form at https://tech.theacharya.co. We will provide support at Our discretion; Apple has no obligation to do so.
 
 ## Warranty
 
@@ -61,8 +61,8 @@ You and We agree that Apple, and Apple's subsidiaries, may enforce this Agreemen
 
 ## Contact
 
-Feel free to reach out if you have any questions or issues with the downloaded software. You can contact us [here](https://tech.theacharya.co). 
+If You have any questions about the App, contact Us [here](https://tech.theacharya.co).
 
 ---
 
-Last updated: 10th December 2026
+Last updated: 14th December 2026
