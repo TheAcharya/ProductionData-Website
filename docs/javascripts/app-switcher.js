@@ -31,6 +31,7 @@
       blurb: "Marker Extraction for FCP",
       url: "https://markerdata.theacharya.co",
       icon: "https://markerdata.theacharya.co/static/logo.png",
+      enabled: true,
     },
     {
       id: "production-data",
@@ -38,6 +39,7 @@
       blurb: "Excel Reports from FCP",
       url: "https://productiondata.theacharya.co",
       icon: "https://productiondata.theacharya.co/static/logo.png",
+      enabled: true,
     },
     {
       id: "shot-data",
@@ -45,22 +47,24 @@
       blurb: "FCP to Notion Shot Database",
       url: "https://shotdata.theacharya.co",
       icon: "https://shotdata.theacharya.co/static/logo.png",
+      enabled: true,
     },
-    // Temporarily hidden
-    // {
-    //   id: "dream-sequence",
-    //   name: "Dream Sequence",
-    //   blurb: "Sequence Library for FCP",
-    //   url: "https://dreamsequence.theacharya.co",
-    //   icon: "https://dreamsequence.theacharya.co/static/logo.png",
-    // },
-    // {
-    //   id: "reentry-pro",
-    //   name: "ReEntry Pro",
-    //   blurb: "Advanced Batch Renamer for FCP",
-    //   url: "https://reentrypro.theacharya.co",
-    //   icon: "https://reentrypro.theacharya.co/static/logo.png",
-    // },
+    {
+      id: "dream-sequence",
+      name: "Dream Sequence",
+      blurb: "Sequence Library for FCP",
+      url: "https://dreamsequence.theacharya.co",
+      icon: "https://dreamsequence.theacharya.co/static/logo.png",
+      enabled: false,
+    },
+    {
+      id: "reentry-pro",
+      name: "ReEntry Pro",
+      blurb: "Advanced Batch Renamer for FCP",
+      url: "https://reentrypro.theacharya.co",
+      icon: "https://reentrypro.theacharya.co/static/logo.png",
+      enabled: false,
+    },
   ];
 
   function clipBlurb(text) {
@@ -128,7 +132,9 @@
     var list = document.createElement("ul");
     list.className = "the-acharya-app-switcher__list";
 
-    SITES.forEach(function (site) {
+    SITES.filter(function (site) {
+      return site.enabled !== false;
+    }).forEach(function (site) {
       var isCurrent = site.id === current;
       var li = document.createElement("li");
       li.className = "the-acharya-app-switcher__item";
