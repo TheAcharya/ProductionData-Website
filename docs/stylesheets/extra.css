@@ -400,4 +400,162 @@
   .the-acharya-app-switcher {
     bottom: calc(1.6rem + 1.9rem + 0.35rem);
   }
+  /* Hero landing: no TOC chip, so don’t lift the FAB into the CTA row */
+  body:has(.rp-hero) .the-acharya-app-switcher {
+    bottom: max(1.2rem, env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* --------------------------------------------------------------------------
+   The Acharya Technology — app hero page
+   Space field + logo; scheme-aware (slate / default)
+   -------------------------------------------------------------------------- */
+body:has(.rp-hero) {
+  overflow: hidden;
+  background: #07080d;
+}
+body:has(.rp-hero)[data-md-color-scheme="default"] {
+  background: #eef0f8;
+}
+body:has(.rp-hero) .md-sidebar--secondary {
+  display: none;
+}
+@media screen and (min-width: 76.25em) {
+  body:has(.rp-hero) .md-sidebar--primary {
+    display: none;
+  }
+}
+.rp-hero {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-top: 4rem;
+  overflow: hidden;
+  background: #07080d;
+  color: #f7f7f8;
+}
+[data-md-color-scheme="default"] .rp-hero {
+  background: #eef0f8;
+  color: #1a1c28;
+}
+.rp-hero__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+.rp-hero__visual {
+  position: absolute;
+  z-index: 1;
+  top: 44%;
+  right: clamp(1.5rem, 10vw, 12rem);
+  width: min(13.5rem, 28vw);
+  aspect-ratio: 1;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.rp-hero__glow {
+  position: absolute;
+  inset: -55%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, rgba(100, 207, 126, 0.16) 0%, rgba(100, 207, 126, 0.05) 42%, transparent 72%);
+  filter: blur(14px);
+  opacity: 0.85;
+}
+.rp-hero__logo {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 22.5%;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 18px 50px rgba(0, 0, 0, 0.45),
+    0 0 48px rgba(100, 207, 126, 0.16);
+}
+.rp-hero__inner {
+  position: relative;
+  z-index: 2;
+  width: min(36rem, 100%);
+  margin: 0;
+  margin-right: auto;
+  padding: 0 clamp(1.2rem, 5vw, 3.5rem) max(3.5rem, calc(1.5rem + env(safe-area-inset-bottom, 0px)));
+  text-align: left;
+}
+/* Hero has no “On this page” control — keep FAB at the true bottom corner */
+body:has(.rp-hero) .the-acharya-app-switcher {
+  bottom: max(1.2rem, env(safe-area-inset-bottom, 0px));
+}
+@media screen and (max-width: 64em) {
+  .rp-hero__visual {
+    top: 38%;
+    right: 50%;
+    width: min(11rem, 36vw);
+    transform: translate(50%, -50%);
+    opacity: 0.95;
+  }
+}
+@media screen and (max-width: 45em) {
+  .rp-hero__visual {
+    top: 36%;
+    width: min(10rem, 42vw);
+  }
+}
+.rp-hero__title {
+  color: #f7f7f8;
+  font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 0.4rem;
+  text-align: left;
+}
+[data-md-color-scheme="default"] .rp-hero__title {
+  color: #1a1c28;
+}
+.rp-hero__lede {
+  color: rgba(247, 247, 248, 0.72);
+  font-size: clamp(0.9rem, 1.4vw, 1rem);
+  line-height: 1.45;
+  margin: 0;
+  text-align: left;
+}
+[data-md-color-scheme="default"] .rp-hero__lede {
+  color: rgba(26, 28, 40, 0.72);
+}
+.rp-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+@media screen and (max-width: 45em) {
+  .rp-hero__actions {
+    /* Clear the Acharya FAB so Learn more is not covered */
+    padding-right: 3.25rem;
+  }
+}
+.rp-hero .md-button {
+  color: #f7f7f8;
+  background: transparent;
+  border: 1px solid rgba(247, 247, 248, 0.35);
+}
+[data-md-color-scheme="default"] .rp-hero .md-button {
+  color: #1a1c28;
+  border-color: rgba(26, 28, 40, 0.28);
+}
+.rp-hero .md-button--primary {
+  color: #fff;
+  background: #64cf7e;
+  border-color: #64cf7e;
+}
+[data-md-color-scheme="default"] .rp-hero .md-button--primary {
+  color: #fff;
+  background: #64cf7e;
+  border-color: #64cf7e;
 }

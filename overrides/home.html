@@ -1,0 +1,22 @@
+{% extends "main.html" %}
+
+{% block hero %}
+<section class="rp-hero">
+  <canvas id="rp-hero-canvas" class="rp-hero__canvas" aria-hidden="true"></canvas>
+  <div class="rp-hero__visual" aria-hidden="true">
+    <span class="rp-hero__glow"></span>
+    <img class="rp-hero__logo" src="/static/logo.png" width="1024" height="1024" alt="">
+  </div>
+  <div class="rp-hero__inner md-typeset">
+    <h1 class="rp-hero__title">The lightweight spreadsheet creation application crafted for Final Cut Pro</h1>
+    <p class="rp-hero__lede">Production Data allows users to export Excel production reports from Final Cut Pro timelines.</p>
+    <div class="rp-hero__actions">
+      <a class="md-button md-button--primary" href="https://apps.apple.com/app/production-data/id6788936506" target="_blank" rel="noopener noreferrer">App Store</a>
+      <a class="md-button" href="/welcome/">Learn more</a>
+    </div>
+  </div>
+</section>
+{% endblock %}
+
+{% block container %}{% endblock %}
+{% block footer %}{% endblock %}

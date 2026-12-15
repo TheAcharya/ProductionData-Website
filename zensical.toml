@@ -10,7 +10,7 @@ copyright = '&copy; Copyright 2027 <a href="https://tech.theacharya.co">The Acha
 docs_dir = "docs"
 site_dir = "site"
 extra_css = ["stylesheets/extra.css"]
-extra_javascript = ["javascripts/videojs.js", "javascripts/app-switcher.js", "javascripts/app-store-chip.js"]
+extra_javascript = ["javascripts/videojs.js", "javascripts/app-switcher.js", "javascripts/app-store-chip.js", "javascripts/home-hero.js"]
 
 not_in_nav = """
 additional-credits.md
@@ -18,7 +18,7 @@ license.md
 """
 
 nav = [
-  { "Welcome" = "index.md" },
+  { "Welcome" = "welcome.md" },
   { "Case Study" = [
     "case-study/final-cut-pro-enigma.md",
     "case-study/reviving-a-lost-feature.md",
