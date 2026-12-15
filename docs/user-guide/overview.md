@@ -30,7 +30,7 @@ Production Data's Mac App Store Page
 
 ## Onboarding
 
-It is imperative to review Production Data’s Onboarding information and instructions to familiarise yourself with its key features and perform necessary initial steps before using the application.
+It is imperative to review **Production Data**’s Onboarding information and instructions to familiarise yourself with its key features and perform necessary initial steps before using the application.
 
 ![](/assets/pd-onboarding.gif)
 /// caption
@@ -41,4 +41,4 @@ Production Data's Onboarding Screen
 
 As **Production Data** is distributed through the Mac App Store, you can uninstall it the same way as any other Mac App Store application. Simply locate **Production Data** in your `Applications` folder, then drag its icon to the Trash, or right-click the icon and select Move to Trash.
 
-Should you wish to remove any residual application data, caches, or preference files that may remain afterwards, you may find a third-party uninstaller helpful. Two well-regarded options are [Pearcleaner](https://github.com/alienator88/Pearcleaner), a free and open-source uninstaller, and [AppCleaner](https://freemacsoft.net/appcleaner/), a free, long-established utility. Either of these can scan for and remove any leftover files associated with Production Data beyond the standard uninstall process.
+Should you wish to remove any residual application data, caches, or preference files that may remain afterwards, you may find a third-party uninstaller helpful. Two well-regarded options are [Pearcleaner](https://github.com/alienator88/Pearcleaner), a free and open-source uninstaller, and [AppCleaner](https://freemacsoft.net/appcleaner/), a free, long-established utility. Either of these can scan for and remove any leftover files associated with **Production Data** beyond the standard uninstall process.
