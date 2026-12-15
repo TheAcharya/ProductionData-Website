@@ -451,10 +451,11 @@ body:has(.rp-hero) .md-sidebar--secondary {
   position: absolute;
   z-index: 1;
   top: 44%;
-  right: clamp(1.5rem, 10vw, 12rem);
+  left: 50%;
+  right: auto;
   width: min(13.5rem, 28vw);
   aspect-ratio: 1;
-  transform: translateY(-50%);
+  transform: translate(-50%, -50%);
   pointer-events: none;
 }
 .rp-hero__glow {
@@ -479,13 +480,20 @@ body:has(.rp-hero) .md-sidebar--secondary {
     0 0 48px rgba(100, 207, 126, 0.16);
 }
 .rp-hero__inner {
+  /* Same horizontal track as .md-header__inner.md-grid; pad to logo left edge */
   position: relative;
   z-index: 2;
-  width: min(36rem, 100%);
-  margin: 0;
-  margin-right: auto;
-  padding: 0 clamp(1.2rem, 5vw, 3.5rem) max(3.5rem, calc(1.5rem + env(safe-area-inset-bottom, 0px)));
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 61rem;
+  margin: 0 auto;
+  padding: 0 clamp(1.2rem, 5vw, 3.5rem) max(3.5rem, calc(1.5rem + env(safe-area-inset-bottom, 0px))) 1rem;
   text-align: left;
+}
+.rp-hero__title,
+.rp-hero__lede,
+.rp-hero__actions {
+  max-width: 26rem;
 }
 /* Hero has no “On this page” control — keep FAB at the true bottom corner */
 body:has(.rp-hero) .the-acharya-app-switcher {
@@ -494,9 +502,7 @@ body:has(.rp-hero) .the-acharya-app-switcher {
 @media screen and (max-width: 64em) {
   .rp-hero__visual {
     top: 38%;
-    right: 50%;
     width: min(11rem, 36vw);
-    transform: translate(50%, -50%);
     opacity: 0.95;
   }
 }
@@ -526,6 +532,14 @@ body:has(.rp-hero) .the-acharya-app-switcher {
 }
 [data-md-color-scheme="default"] .rp-hero__lede {
   color: rgba(26, 28, 40, 0.72);
+}
+/* Spacing only — don’t raise specificity on font-size (md-typeset h1 would jump) */
+.rp-hero__inner.md-typeset h1.rp-hero__title {
+  margin-bottom: 0.55rem;
+}
+.rp-hero__inner.md-typeset p.rp-hero__lede {
+  margin-top: 0;
+  margin-bottom: 0;
 }
 .rp-hero__actions {
   display: flex;
