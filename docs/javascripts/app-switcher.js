@@ -79,7 +79,7 @@
     if (host.indexOf("shotdata") !== -1) return "shot-data";
     if (host.indexOf("productiondata") !== -1) return "production-data";
     if (host.indexOf("markerdata") !== -1) return "marker-data";
-    if (host.indexOf("reentry") !== -1) return "reentry-pro";
+    if (host.indexOf("reentrypro") !== -1) return "reentry-pro";
     if (host.indexOf("dreamsequence") !== -1) return "dream-sequence";
     return "production-data";
   }
