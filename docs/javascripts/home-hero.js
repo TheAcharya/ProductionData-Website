@@ -307,13 +307,72 @@
     }
   }
 
+
+  /* Prefer the *visible* palette control — the hidden twin sits at left:0 and would yank the logo */
+  function paletteToggle() {
+    var form = document.querySelector('form[data-md-component="palette"]');
+    var nodes = form
+      ? form.querySelectorAll(".md-header__button")
+      : document.querySelectorAll(
+          '.md-header label[for^="__palette"], .md-header [title*="light mode"], .md-header [title*="dark mode"]'
+        );
+    for (var i = 0; i < nodes.length; i++) {
+      var el = nodes[i];
+      var cs = window.getComputedStyle(el);
+      if (cs.display === "none" || cs.visibility === "hidden") continue;
+      var r = el.getBoundingClientRect();
+      if (r.width > 0 && r.height > 0) return el;
+    }
+    return null;
+  }
+
+  /* Align logo left edge with the header palette (dark/light) toggle on desktop */
+  function alignVisualToPalette(visual) {
+    if (!visual) return;
+    var narrow = window.matchMedia("(max-width: 64em)").matches;
+    if (narrow) {
+      visual.style.left = "50%";
+      visual.style.right = "auto";
+      visual.style.transform = "translate(-50%, -50%)";
+      visual.classList.add("is-placed");
+      return;
+    }
+    var toggle = paletteToggle();
+    if (!toggle) {
+      visual.classList.add("is-placed");
+      return;
+    }
+    var left = toggle.getBoundingClientRect().left;
+    var width = visual.getBoundingClientRect().width;
+    var maxLeft = Math.max(16, window.innerWidth - width - 16);
+    left = Math.min(Math.max(16, left), maxLeft);
+    visual.style.left = left + "px";
+    visual.style.right = "auto";
+    visual.style.transform = "translateY(-50%)";
+    visual.classList.add("is-placed");
+  }
+
   function init() {
     var canvas = document.getElementById("rp-hero-canvas");
     if (!canvas || canvas.dataset.rpReady) return;
     canvas.dataset.rpReady = "1";
     var visual = document.querySelector(".rp-hero__visual");
+    alignVisualToPalette(visual);
+    window.addEventListener("resize", function () {
+      alignVisualToPalette(visual);
+    });
+    if (window.MutationObserver) {
+      var moAlign = new MutationObserver(function () {
+        alignVisualToPalette(visual);
+      });
+      moAlign.observe(document.body, {
+        attributes: true,
+        attributeFilter: ["data-md-color-scheme"]
+      });
+    }
     start(canvas, visual);
   }
+
 
   if (window.document$ && typeof window.document$.subscribe === "function") {
     window.document$.subscribe(init);
