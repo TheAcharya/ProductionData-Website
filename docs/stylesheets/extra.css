@@ -448,7 +448,7 @@ body:has(.rp-hero) .md-sidebar--secondary {
   z-index: 0;
 }
 .rp-hero__visual {
-  /* Hidden until home-hero.js places it — avoids center→toggle jump on refresh */
+  /* Hidden until home-hero.js places it — avoids center→search jump on refresh */
   position: absolute;
   z-index: 1;
   top: 44%;

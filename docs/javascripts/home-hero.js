@@ -308,16 +308,17 @@
   }
 
 
-  /* Prefer the *visible* palette control — the hidden twin sits at left:0 and would yank the logo */
-  function paletteToggle() {
-    var form = document.querySelector('form[data-md-component="palette"]');
-    var nodes = form
-      ? form.querySelectorAll(".md-header__button")
-      : document.querySelectorAll(
-          '.md-header label[for^="__palette"], .md-header [title*="light mode"], .md-header [title*="dark mode"]'
-        );
-    for (var i = 0; i < nodes.length; i++) {
-      var el = nodes[i];
+  /* Visible search control — prefer the search field/form, then the header search label */
+  function searchAnchor() {
+    var candidates = [
+      document.querySelector(".md-search__form"),
+      document.querySelector('.md-header [data-md-component="search"]'),
+      document.querySelector(".md-header .md-search"),
+      document.querySelector('.md-header label[for="__search"]')
+    ];
+    for (var i = 0; i < candidates.length; i++) {
+      var el = candidates[i];
+      if (!el) continue;
       var cs = window.getComputedStyle(el);
       if (cs.display === "none" || cs.visibility === "hidden") continue;
       var r = el.getBoundingClientRect();
@@ -326,8 +327,8 @@
     return null;
   }
 
-  /* Align logo left edge with the header palette (dark/light) toggle on desktop */
-  function alignVisualToPalette(visual) {
+  /* Align logo left edge with the start of the header search field on desktop */
+  function alignVisualToSearch(visual) {
     if (!visual) return;
     var narrow = window.matchMedia("(max-width: 64em)").matches;
     if (narrow) {
@@ -337,12 +338,12 @@
       visual.classList.add("is-placed");
       return;
     }
-    var toggle = paletteToggle();
-    if (!toggle) {
+    var anchor = searchAnchor();
+    if (!anchor) {
       visual.classList.add("is-placed");
       return;
     }
-    var left = toggle.getBoundingClientRect().left;
+    var left = anchor.getBoundingClientRect().left;
     var width = visual.getBoundingClientRect().width;
     var maxLeft = Math.max(16, window.innerWidth - width - 16);
     left = Math.min(Math.max(16, left), maxLeft);
@@ -357,19 +358,10 @@
     if (!canvas || canvas.dataset.rpReady) return;
     canvas.dataset.rpReady = "1";
     var visual = document.querySelector(".rp-hero__visual");
-    alignVisualToPalette(visual);
+    alignVisualToSearch(visual);
     window.addEventListener("resize", function () {
-      alignVisualToPalette(visual);
+      alignVisualToSearch(visual);
     });
-    if (window.MutationObserver) {
-      var moAlign = new MutationObserver(function () {
-        alignVisualToPalette(visual);
-      });
-      moAlign.observe(document.body, {
-        attributes: true,
-        attributeFilter: ["data-md-color-scheme"]
-      });
-    }
     start(canvas, visual);
   }
 
