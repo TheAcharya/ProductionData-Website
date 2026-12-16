@@ -572,22 +572,74 @@ body:has(.rp-hero) .the-acharya-app-switcher {
     padding-right: 3.25rem;
   }
 }
-.rp-hero .md-button {
+/* Solid controls. Same shadow as the app popup, with no blur and no glass edge. */
+.rp-hero .md-typeset .md-button {
   color: #f7f7f8;
-  background: transparent;
-  border: 1px solid rgba(247, 247, 248, 0.35);
+  background-color: #171a22;
+  border: 0;
+  box-shadow: var(--md-shadow-z2);
 }
-[data-md-color-scheme="default"] .rp-hero .md-button {
+.rp-hero .md-typeset .md-button:hover,
+.rp-hero .md-typeset .md-button:focus-visible {
+  color: #f7f7f8;
+  background-color: #262a36;
+  border: 0;
+  box-shadow: var(--md-shadow-z2);
+}
+[data-md-color-scheme="default"] .rp-hero .md-typeset .md-button {
   color: #1a1c28;
-  border-color: rgba(26, 28, 40, 0.28);
+  background-color: #ffffff;
 }
-.rp-hero .md-button--primary {
-  color: #fff;
-  background: #64cf7e;
-  border-color: #64cf7e;
+[data-md-color-scheme="default"] .rp-hero .md-typeset .md-button:hover,
+[data-md-color-scheme="default"] .rp-hero .md-typeset .md-button:focus-visible {
+  color: #1a1c28;
+  background-color: #e6e8f2;
 }
-[data-md-color-scheme="default"] .rp-hero .md-button--primary {
+.rp-hero .md-typeset .md-button--primary,
+[data-md-color-scheme="default"] .rp-hero .md-typeset .md-button--primary {
   color: #fff;
-  background: #64cf7e;
-  border-color: #64cf7e;
+  background-color: var(--md-accent-fg-color);
+  border: 0;
+  box-shadow: var(--md-shadow-z2);
+}
+.rp-hero .md-typeset .md-button--primary:hover,
+.rp-hero .md-typeset .md-button--primary:focus-visible,
+[data-md-color-scheme="default"] .rp-hero .md-typeset .md-button--primary:hover,
+[data-md-color-scheme="default"] .rp-hero .md-typeset .md-button--primary:focus-visible {
+  color: #fff;
+  background-color: var(--md-primary-fg-color--dark);
+  border: 0;
+}
+body:has(.rp-hero) .the-acharya-app-switcher__fab {
+  background-color: #171a22;
+  color: #f7f7f8;
+  border: 0;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+body:has(.rp-hero) .the-acharya-app-switcher__fab:hover,
+body:has(.rp-hero) .the-acharya-app-switcher__fab:focus-visible {
+  color: #f7f7f8;
+  background-color: #262a36;
+  border: 0;
+}
+body:has(.rp-hero) .the-acharya-app-switcher[data-open="true"] .the-acharya-app-switcher__fab {
+  color: var(--md-accent-fg-color);
+  background-color: #171a22;
+  border: 0;
+  box-shadow: var(--md-shadow-z2);
+  animation: none;
+}
+body[data-md-color-scheme="default"]:has(.rp-hero) .the-acharya-app-switcher__fab {
+  background-color: #ffffff;
+  color: #1a1c28;
+}
+body[data-md-color-scheme="default"]:has(.rp-hero) .the-acharya-app-switcher__fab:hover,
+body[data-md-color-scheme="default"]:has(.rp-hero) .the-acharya-app-switcher__fab:focus-visible {
+  color: #1a1c28;
+  background-color: #e6e8f2;
+}
+body[data-md-color-scheme="default"]:has(.rp-hero) .the-acharya-app-switcher[data-open="true"] .the-acharya-app-switcher__fab {
+  color: var(--md-accent-fg-color);
+  background-color: #ffffff;
 }
