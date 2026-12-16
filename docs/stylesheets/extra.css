@@ -11,6 +11,16 @@
   --md-accent-fg-color--transparent: #64cf7e1a;
 }
 
+/* Same 0.05rem hairline as Zensical's header divider, resolved per scheme. */
+:root {
+  --zensical-lift: 0 0.2rem 0.5rem #0000001a;
+  --zensical-shadow: var(--zensical-lift), 0 0 0 0.05rem var(--md-default-fg-color--lightest);
+}
+[data-md-color-scheme="slate"] {
+  --zensical-lift: 0 0.2rem 0.5rem #00000040;
+  --zensical-shadow: var(--zensical-lift), 0 0 0 0.05rem var(--md-default-fg-color--lightest);
+}
+
 /* ============================================================================
    Site chrome & content
    ============================================================================ */
@@ -214,7 +224,7 @@
   background-color: var(--md-default-bg-color--light);
   -webkit-backdrop-filter: blur(0.4rem);
   backdrop-filter: blur(0.4rem);
-  box-shadow: var(--md-shadow-z2);
+  box-shadow: var(--zensical-shadow);
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -233,7 +243,7 @@
   color: var(--md-accent-fg-color);
   animation: none;
   box-shadow:
-    var(--md-shadow-z2),
+    var(--zensical-shadow),
     0 0 0 2px color-mix(in srgb, var(--md-accent-fg-color) 55%, transparent);
 }
 
@@ -241,13 +251,13 @@
   0%,
   100% {
     box-shadow:
-      var(--md-shadow-z2),
+      var(--zensical-shadow),
       0 0 0 0 color-mix(in srgb, var(--md-accent-fg-color) 0%, transparent),
       0 0 0.35rem 0 color-mix(in srgb, var(--md-accent-fg-color) 25%, transparent);
   }
   50% {
     box-shadow:
-      var(--md-shadow-z2),
+      var(--zensical-shadow),
       0 0 0 0.35rem color-mix(in srgb, var(--md-accent-fg-color) 28%, transparent),
       0 0 0.75rem 0.1rem color-mix(in srgb, var(--md-accent-fg-color) 45%, transparent);
   }
@@ -257,7 +267,7 @@
   .the-acharya-app-switcher__fab {
     animation: none;
     box-shadow:
-      var(--md-shadow-z2),
+      var(--zensical-shadow),
       0 0 0 2px color-mix(in srgb, var(--md-accent-fg-color) 45%, transparent),
       0 0 0.45rem 0 color-mix(in srgb, var(--md-accent-fg-color) 35%, transparent);
   }
@@ -401,7 +411,7 @@
     bottom: calc(1.6rem + 1.9rem + 0.35rem);
   }
   /* Hero landing: no TOC chip, so don’t lift the FAB into the CTA row */
-  body:has(.rp-hero) .the-acharya-app-switcher {
+  body:has(.zensical-hero) .the-acharya-app-switcher {
     bottom: max(1.2rem, env(safe-area-inset-bottom, 0px));
   }
 }
@@ -410,22 +420,22 @@
    The Acharya Technology — app hero page
    Space field + logo; scheme-aware (slate / default)
    -------------------------------------------------------------------------- */
-body:has(.rp-hero) {
+body:has(.zensical-hero) {
   overflow: hidden;
   background: #07080d;
 }
-body:has(.rp-hero)[data-md-color-scheme="default"] {
+body:has(.zensical-hero)[data-md-color-scheme="default"] {
   background: #eef0f8;
 }
-body:has(.rp-hero) .md-sidebar--secondary {
+body:has(.zensical-hero) .md-sidebar--secondary {
   display: none;
 }
 @media screen and (min-width: 76.25em) {
-  body:has(.rp-hero) .md-sidebar--primary {
+  body:has(.zensical-hero) .md-sidebar--primary {
     display: none;
   }
 }
-.rp-hero {
+.zensical-hero {
   position: fixed;
   inset: 0;
   /* Floor at the viewport. inset stretches the hero; min-height only grows it
@@ -441,11 +451,11 @@ body:has(.rp-hero) .md-sidebar--secondary {
   background: #07080d;
   color: #f7f7f8;
 }
-[data-md-color-scheme="default"] .rp-hero {
+[data-md-color-scheme="default"] .zensical-hero {
   background: #eef0f8;
   color: #1a1c28;
 }
-.rp-hero__canvas {
+.zensical-hero__canvas {
   position: absolute;
   inset: 0;
   display: block;
@@ -455,7 +465,7 @@ body:has(.rp-hero) .md-sidebar--secondary {
   min-height: 100%;
   z-index: 0;
 }
-.rp-hero__visual {
+.zensical-hero__visual {
   /* Hidden until home-hero.js places it — avoids center→search jump on refresh */
   position: absolute;
   z-index: 1;
@@ -468,10 +478,10 @@ body:has(.rp-hero) .md-sidebar--secondary {
   pointer-events: none;
   opacity: 0;
 }
-.rp-hero__visual.is-placed {
+.zensical-hero__visual.is-placed {
   opacity: 1;
 }
-.rp-hero__glow {
+.zensical-hero__glow {
   position: absolute;
   inset: -55%;
   border-radius: 50%;
@@ -480,7 +490,7 @@ body:has(.rp-hero) .md-sidebar--secondary {
   filter: blur(14px);
   opacity: 0.85;
 }
-.rp-hero__logo {
+.zensical-hero__logo {
   position: relative;
   z-index: 1;
   display: block;
@@ -492,12 +502,12 @@ body:has(.rp-hero) .md-sidebar--secondary {
     0 10px 28px rgba(0, 0, 0, 0.28),
     0 0 28px rgba(100, 207, 126, 0.16);
 }
-[data-md-color-scheme="default"] .rp-hero__logo {
+[data-md-color-scheme="default"] .zensical-hero__logo {
   box-shadow:
     0 8px 22px rgba(0, 0, 0, 0.08),
     0 0 24px rgba(100, 207, 126, 0.10);
 }
-.rp-hero__inner {
+.zensical-hero__inner {
   /* Same horizontal track as .md-header__inner.md-grid; pad to logo left edge */
   position: relative;
   z-index: 2;
@@ -508,29 +518,29 @@ body:has(.rp-hero) .md-sidebar--secondary {
   padding: 0 clamp(1.2rem, 5vw, 3.5rem) max(3.5rem, calc(1.5rem + env(safe-area-inset-bottom, 0px))) 1rem;
   text-align: left;
 }
-.rp-hero__title,
-.rp-hero__lede,
-.rp-hero__actions {
+.zensical-hero__title,
+.zensical-hero__lede,
+.zensical-hero__actions {
   max-width: 26rem;
 }
 /* Hero has no “On this page” control — keep FAB at the true bottom corner */
-body:has(.rp-hero) .the-acharya-app-switcher {
+body:has(.zensical-hero) .the-acharya-app-switcher {
   bottom: max(1.2rem, env(safe-area-inset-bottom, 0px));
 }
 @media screen and (max-width: 64em) {
-  .rp-hero__visual {
+  .zensical-hero__visual {
     top: 38%;
     width: min(11rem, 36vw);
     opacity: 0.95;
   }
 }
 @media screen and (max-width: 45em) {
-  .rp-hero__visual {
+  .zensical-hero__visual {
     top: 36%;
     width: min(10rem, 42vw);
   }
 }
-.rp-hero__title {
+.zensical-hero__title {
   color: #f7f7f8;
   font-size: clamp(1.65rem, 3.2vw, 2.35rem);
   font-weight: 700;
@@ -538,28 +548,28 @@ body:has(.rp-hero) .the-acharya-app-switcher {
   margin: 0 0 0.4rem;
   text-align: left;
 }
-[data-md-color-scheme="default"] .rp-hero__title {
+[data-md-color-scheme="default"] .zensical-hero__title {
   color: #1a1c28;
 }
-.rp-hero__lede {
+.zensical-hero__lede {
   color: rgba(247, 247, 248, 0.72);
   font-size: clamp(0.9rem, 1.4vw, 1rem);
   line-height: 1.45;
   margin: 0;
   text-align: left;
 }
-[data-md-color-scheme="default"] .rp-hero__lede {
+[data-md-color-scheme="default"] .zensical-hero__lede {
   color: rgba(26, 28, 40, 0.72);
 }
 /* Spacing only — don’t raise specificity on font-size (md-typeset h1 would jump) */
-.rp-hero__inner.md-typeset h1.rp-hero__title {
+.zensical-hero__inner.md-typeset h1.zensical-hero__title {
   margin-bottom: 0.55rem;
 }
-.rp-hero__inner.md-typeset p.rp-hero__lede {
+.zensical-hero__inner.md-typeset p.zensical-hero__lede {
   margin-top: 0;
   margin-bottom: 0;
 }
-.rp-hero__actions {
+.zensical-hero__actions {
   display: flex;
   flex-wrap: wrap;
   justify-content: flex-start;
@@ -567,79 +577,79 @@ body:has(.rp-hero) .the-acharya-app-switcher {
   margin-top: 1.5rem;
 }
 @media screen and (max-width: 45em) {
-  .rp-hero__actions {
+  .zensical-hero__actions {
     /* Clear the Acharya FAB so Learn more is not covered */
     padding-right: 3.25rem;
   }
 }
-/* Solid controls. Same shadow as the app popup, with no blur and no glass edge. */
-.rp-hero .md-typeset .md-button {
+/* Solid controls. Hairline matches the Zensical header divider in both schemes. */
+.zensical-hero .md-typeset .md-button {
   color: #f7f7f8;
   background-color: #171a22;
   border: 0;
-  box-shadow: var(--md-shadow-z2);
+  box-shadow: var(--zensical-shadow);
 }
-.rp-hero .md-typeset .md-button:hover,
-.rp-hero .md-typeset .md-button:focus-visible {
+.zensical-hero .md-typeset .md-button:hover,
+.zensical-hero .md-typeset .md-button:focus-visible {
   color: #f7f7f8;
   background-color: #262a36;
   border: 0;
-  box-shadow: var(--md-shadow-z2);
+  box-shadow: var(--zensical-shadow);
 }
-[data-md-color-scheme="default"] .rp-hero .md-typeset .md-button {
+[data-md-color-scheme="default"] .zensical-hero .md-typeset .md-button {
   color: #1a1c28;
   background-color: #ffffff;
 }
-[data-md-color-scheme="default"] .rp-hero .md-typeset .md-button:hover,
-[data-md-color-scheme="default"] .rp-hero .md-typeset .md-button:focus-visible {
+[data-md-color-scheme="default"] .zensical-hero .md-typeset .md-button:hover,
+[data-md-color-scheme="default"] .zensical-hero .md-typeset .md-button:focus-visible {
   color: #1a1c28;
   background-color: #e6e8f2;
 }
-.rp-hero .md-typeset .md-button--primary,
-[data-md-color-scheme="default"] .rp-hero .md-typeset .md-button--primary {
+.zensical-hero .md-typeset .md-button--primary,
+[data-md-color-scheme="default"] .zensical-hero .md-typeset .md-button--primary {
   color: #fff;
   background-color: var(--md-accent-fg-color);
   border: 0;
-  box-shadow: var(--md-shadow-z2);
+  box-shadow: var(--zensical-shadow);
 }
-.rp-hero .md-typeset .md-button--primary:hover,
-.rp-hero .md-typeset .md-button--primary:focus-visible,
-[data-md-color-scheme="default"] .rp-hero .md-typeset .md-button--primary:hover,
-[data-md-color-scheme="default"] .rp-hero .md-typeset .md-button--primary:focus-visible {
+.zensical-hero .md-typeset .md-button--primary:hover,
+.zensical-hero .md-typeset .md-button--primary:focus-visible,
+[data-md-color-scheme="default"] .zensical-hero .md-typeset .md-button--primary:hover,
+[data-md-color-scheme="default"] .zensical-hero .md-typeset .md-button--primary:focus-visible {
   color: #fff;
   background-color: var(--md-primary-fg-color--dark);
   border: 0;
 }
-body:has(.rp-hero) .the-acharya-app-switcher__fab {
+body:has(.zensical-hero) .the-acharya-app-switcher__fab {
   background-color: #171a22;
   color: #f7f7f8;
   border: 0;
   -webkit-backdrop-filter: none;
   backdrop-filter: none;
 }
-body:has(.rp-hero) .the-acharya-app-switcher__fab:hover,
-body:has(.rp-hero) .the-acharya-app-switcher__fab:focus-visible {
+body:has(.zensical-hero) .the-acharya-app-switcher__fab:hover,
+body:has(.zensical-hero) .the-acharya-app-switcher__fab:focus-visible {
   color: #f7f7f8;
   background-color: #262a36;
   border: 0;
 }
-body:has(.rp-hero) .the-acharya-app-switcher[data-open="true"] .the-acharya-app-switcher__fab {
+body:has(.zensical-hero) .the-acharya-app-switcher[data-open="true"] .the-acharya-app-switcher__fab {
   color: var(--md-accent-fg-color);
   background-color: #171a22;
   border: 0;
-  box-shadow: var(--md-shadow-z2);
+  box-shadow: var(--zensical-shadow);
   animation: none;
 }
-body[data-md-color-scheme="default"]:has(.rp-hero) .the-acharya-app-switcher__fab {
+body[data-md-color-scheme="default"]:has(.zensical-hero) .the-acharya-app-switcher__fab {
   background-color: #ffffff;
   color: #1a1c28;
 }
-body[data-md-color-scheme="default"]:has(.rp-hero) .the-acharya-app-switcher__fab:hover,
-body[data-md-color-scheme="default"]:has(.rp-hero) .the-acharya-app-switcher__fab:focus-visible {
+body[data-md-color-scheme="default"]:has(.zensical-hero) .the-acharya-app-switcher__fab:hover,
+body[data-md-color-scheme="default"]:has(.zensical-hero) .the-acharya-app-switcher__fab:focus-visible {
   color: #1a1c28;
   background-color: #e6e8f2;
 }
-body[data-md-color-scheme="default"]:has(.rp-hero) .the-acharya-app-switcher[data-open="true"] .the-acharya-app-switcher__fab {
+body[data-md-color-scheme="default"]:has(.zensical-hero) .the-acharya-app-switcher[data-open="true"] .the-acharya-app-switcher__fab {
   color: var(--md-accent-fg-color);
   background-color: #ffffff;
 }
