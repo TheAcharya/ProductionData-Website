@@ -112,12 +112,30 @@
     }
 
     function size() {
-      var r = canvas.getBoundingClientRect();
-      w = r.width;
-      h = r.height;
-      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      /* Size from the hero, not the canvas bitmap. Every current engine can
+         shrink a canvas to its width/height ratio when the CSS height is a
+         percentage, which leaves a hard edge. Pixel width and height are
+         definite, so that ratio cannot shrink the field. */
+      var hero = canvas.parentElement || canvas;
+      var r = hero.getBoundingClientRect();
+      var vv = window.visualViewport;
+      var nextW = Math.max(1, Math.ceil(r.width || 0));
+      var nextH = Math.max(1, Math.ceil(r.height || 0));
+      if (vv) {
+        var vw = Math.ceil(vv.width || 0);
+        var vh = Math.ceil(vv.height || 0);
+        if (vw > nextW + 1) nextW = vw;
+        if (vh > nextH + 1) nextH = vh;
+      }
+      var nextDpr = Math.min(window.devicePixelRatio || 1, 2);
+      if (nextW === w && nextH === h && nextDpr === dpr && canvas.width > 1) return;
+      w = nextW;
+      h = nextH;
+      dpr = nextDpr;
       canvas.width = Math.max(1, Math.floor(w * dpr));
       canvas.height = Math.max(1, Math.floor(h * dpr));
+      canvas.style.width = w + "px";
+      canvas.style.height = h + "px";
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       origin();
       seed();
@@ -288,11 +306,25 @@
       frame();
     }
 
-    window.addEventListener("resize", function () {
+    function onResize() {
       if (!document.body.contains(canvas)) return;
       size();
       if (reduce) render(false);
-    });
+    }
+
+    window.addEventListener("resize", onResize);
+    if (window.visualViewport) {
+      window.visualViewport.addEventListener("resize", onResize);
+    }
+
+    if (window.ResizeObserver && canvas.parentElement) {
+      var ro = new ResizeObserver(function () {
+        if (!document.body.contains(canvas)) return;
+        size();
+        if (reduce) render(false);
+      });
+      ro.observe(canvas.parentElement);
+    }
 
     /* Palette toggle updates data-md-color-scheme on <body> */
     if (window.MutationObserver) {
