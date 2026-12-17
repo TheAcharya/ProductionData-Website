@@ -3,6 +3,20 @@
 -#}
 {% extends "base.html" %}
 
+{#- Browser-tab title: "Page - <title_suffix>", for example "Home - <site name> for Final Cut Pro".
+    The suffix is extra.title_suffix in zensical.toml (falls back to site_name), so site_name
+    (header, social cards) is unchanged. Same logic as Zensical's base.html htmltitle block. -#}
+{% block htmltitle %}
+  {% set suffix = config.extra.title_suffix or config.site_name %}
+  {% if page.meta and page.meta.title %}
+    <title>{{ page.meta.title }} - {{ suffix }}</title>
+  {% elif page.title and not page.is_homepage %}
+    <title>{{ page.title | striptags }} - {{ suffix }}</title>
+  {% else %}
+    <title>{{ suffix }}</title>
+  {% endif %}
+{% endblock %}
+
 {% block extrahead %}
   {% include "partials/includes/head.html" %}
 {% endblock %}

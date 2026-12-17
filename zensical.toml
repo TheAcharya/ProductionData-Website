@@ -95,6 +95,8 @@ toggle.name = "Switch to dark mode"
 
 [project.extra]
 generator = false
+# Browser-tab titles: "Home - Production Data for Final Cut Pro" (overrides/main.html).
+title_suffix = "Production Data for Final Cut Pro"
 
 [project.markdown_extensions]
 abbr = {}
