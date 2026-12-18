@@ -405,6 +405,12 @@
   color: #fff;
 }
 
+.the-acharya-app-switcher__link:hover .the-acharya-app-switcher__name,
+.the-acharya-app-switcher__link:focus-visible .the-acharya-app-switcher__name,
+.the-acharya-app-switcher__link--current .the-acharya-app-switcher__name {
+  color: var(--md-accent-fg-color);
+}
+
 .the-acharya-app-switcher__blurb {
   font-size: 0.65rem;
   line-height: 1.35;
