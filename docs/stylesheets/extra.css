@@ -405,9 +405,13 @@
   color: #fff;
 }
 
-.the-acharya-app-switcher__link:hover .the-acharya-app-switcher__name,
-.the-acharya-app-switcher__link:focus-visible .the-acharya-app-switcher__name,
-.the-acharya-app-switcher__link--current .the-acharya-app-switcher__name {
+/* Scheme-prefixed so these beat the slate #fff name rule (equal 0,2,0 was losing). */
+[data-md-color-scheme="default"] .the-acharya-app-switcher__link:hover .the-acharya-app-switcher__name,
+[data-md-color-scheme="default"] .the-acharya-app-switcher__link:focus-visible .the-acharya-app-switcher__name,
+[data-md-color-scheme="default"] .the-acharya-app-switcher__link--current .the-acharya-app-switcher__name,
+[data-md-color-scheme="slate"] .the-acharya-app-switcher__link:hover .the-acharya-app-switcher__name,
+[data-md-color-scheme="slate"] .the-acharya-app-switcher__link:focus-visible .the-acharya-app-switcher__name,
+[data-md-color-scheme="slate"] .the-acharya-app-switcher__link--current .the-acharya-app-switcher__name {
   color: var(--md-accent-fg-color);
 }
 
