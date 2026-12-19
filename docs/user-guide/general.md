@@ -4,7 +4,7 @@ icon: octicons/gear-24
 ---
 # General Settings
 
-![](/assets/pd-general-settings.png)
+![General Settings](/assets/pd-general-settings.png)
 /// caption
 General Settings
 ///
@@ -163,7 +163,7 @@ To produce a different PDF layout or column set, switch to or update the appropr
 
 ## Sheets
 
-![](/assets/pd-general-settings-sheets.png)
+![Sheets](/assets/pd-general-settings-sheets.png)
 /// caption
 Sheets
 ///
@@ -202,7 +202,7 @@ Checking `Non-Standard Effects & Templates` includes non-Apple effects and Motio
 
 ### Label
 
-![](/assets/pd-general-settings-sheets-copyright.png)
+![Copyright](/assets/pd-general-settings-sheets-copyright.png)
 /// caption
 Copyright
 ///
@@ -224,7 +224,7 @@ If `Copyright` is turned on while the text is empty, the editor opens so you can
 
 ## Columns
 
-![](/assets/pd-general-settings-columns.png)
+![Columns](/assets/pd-general-settings-columns.png)
 /// caption
 Columns
 ///
@@ -249,7 +249,7 @@ Pressing `Disable All` will uncheck all column selections.
 
 ## Notifications
 
-![](/assets/pd-general-settings-notifications.png)
+![Notifications](/assets/pd-general-settings-notifications.png)
 /// caption
 Notifications
 ///
@@ -272,7 +272,7 @@ By <span class="md-badge">Default</span> Progress Bar is shown on **Production D
 
 ### Open macOS Notification Settings
 
-![](/assets/pd-general-settings-notifications_macOS.png)
+![macOS Notification Settings](/assets/pd-general-settings-notifications_macOS.png)
 /// caption
 macOS Notification Settings
 ///

@@ -14,7 +14,7 @@ social:
 
 ## Configuration Setup
 
-![](/assets/pd-reviewing-roles-01.gif)
+![Create Configuration for Roles](/assets/pd-reviewing-roles-01.gif)
 /// caption
 Create Configuration for Roles
 ///

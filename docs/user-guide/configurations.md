@@ -4,14 +4,14 @@ icon: octicons/briefcase-24
 ---
 # Configuration Settings
 
-![](/assets/pd-configuration-settings.png)
+![Configuration Settings](/assets/pd-configuration-settings.png)
 /// caption
 Configuration Settings
 ///
 
 ## Default Configuration
 
-![](/assets/pd-configuration-settings_01.png)
+![Default Configuration](/assets/pd-configuration-settings_01.png)
 /// caption
 Default Configuration
 ///
@@ -26,7 +26,7 @@ You will not be allowed to delete or make changes to the Default Configuration.
 1. Click on the `+` button.
 2. You will be prompted to enter a Configuration Name.
 
-![](/assets/pd-configuration-settings_02.png)
+![Default Configuration](/assets/pd-configuration-settings_02.png)
 /// caption
 Default Configuration
 ///
@@ -36,7 +36,7 @@ Default Configuration
 !!! info "Info"
     Identical Configuration Names are disallowed, and attempts to do so will elicit an error prompt.
 
-![](/assets/pd-configuration-settings_03.png)
+![Couldn't create configuration](/assets/pd-configuration-settings_03.png)
 /// caption
 Couldn't create configuration
 ///
@@ -47,7 +47,7 @@ Couldn't create configuration
 
 At any given time, only a single Configuration may be designated as active.
 
-![](/assets/pd-configuration-settings_04.gif)
+![Active Configuration](/assets/pd-configuration-settings_04.gif)
 /// caption
 Active Configuration
 ///
@@ -61,7 +61,7 @@ Alternatively, you can click on the `Configurations` menu located in the menu ba
 
 1. Click on the `Configurations` menu.
 
-![](/assets/pd-configuration-settings_05.gif)
+![Configurations Menu](/assets/pd-configuration-settings_05.gif)
 /// caption
 Configurations Menu
 ///
@@ -74,7 +74,7 @@ You can also click on the `Quick Configurations Selector` menu located on the to
 
 1. Click on the `Quick Configurations Selector` menu.
 
-![](/assets/pd-configuration-settings_06.gif)
+![Quick Configurations Selector](/assets/pd-configuration-settings_06.gif)
 /// caption
 Quick Configurations Selector
 ///
@@ -87,7 +87,7 @@ You can assign a shortcut to your chosen Configuration. Shortcuts can be assigne
 
 1. Right-click on your desired Configuration.
 
-![](/assets/pd-configuration-settings_08.png)
+![Assign Shortcut](/assets/pd-configuration-settings_08.png)
 /// caption
 Assign Shortcut
 ///
@@ -119,7 +119,7 @@ Select the Configuration, right-click and select `Duplicate`.
 
 On any Active Configuration, modifications to any settings prompts the display of a `Changed` badge adjacent to the Configuration side panel.
 
-![](/assets/pd-configuration-settings_07.png)
+![Configuration Changed](/assets/pd-configuration-settings_07.png)
 /// caption
 Configuration Changed
 ///

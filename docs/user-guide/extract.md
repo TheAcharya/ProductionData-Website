@@ -4,7 +4,7 @@ icon: octicons/home-24
 ---
 # Extract
 
-![](/assets/pd-main.png)
+![Extract Window](/assets/pd-main.png)
 /// caption
 Extract Window
 ///
@@ -15,7 +15,7 @@ Following the creation of your [Configuration](/user-guide/configurations), sele
 
 ## Drag and Drop
 
-![](/assets/pd-main-01.gif)
+![Extract Window](/assets/pd-main-01.gif)
 /// caption
 Extract Window
 ///

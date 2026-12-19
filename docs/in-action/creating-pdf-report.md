@@ -14,7 +14,7 @@ social:
 
 ## Configuration Setup
 
-![](/assets/pd-create-pdf-report-01.gif)
+![Create Configuration for PDF](/assets/pd-create-pdf-report-01.gif)
 /// caption
 Create Configuration for PDF
 ///
@@ -32,7 +32,7 @@ Create Configuration for PDF
 
 ### Optional Sheet Selection
 
-![](/assets/pd-general-settings-sheets.png)
+![Sheets](/assets/pd-general-settings-sheets.png)
 /// caption
 Sheets
 ///
@@ -46,7 +46,7 @@ A summary of enabled sheets is also shown in the status bar on [Extract](/user-g
 
 ### Optional Column Selection
 
-![](/assets/pd-general-settings-columns.png)
+![Columns](/assets/pd-general-settings-columns.png)
 /// caption
 Columns
 ///

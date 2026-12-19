@@ -14,7 +14,7 @@ social:
 
 ## Configuration Setup
 
-![](/assets/pd-include-screenshots-01.gif)
+![Create Configuration for Excel](/assets/pd-include-screenshots-01.gif)
 /// caption
 Create Configuration for Excel
 ///
@@ -32,7 +32,7 @@ Create Configuration for Excel
 
 ### Optional Sheet Selection
 
-![](/assets/pd-general-settings-sheets.png)
+![Sheets](/assets/pd-general-settings-sheets.png)
 /// caption
 Sheets
 ///
@@ -46,7 +46,7 @@ A summary of enabled sheets is also shown in the status bar on [Extract](/user-g
 
 ### Optional Column Selection
 
-![](/assets/pd-general-settings-columns.png)
+![Columns](/assets/pd-general-settings-columns.png)
 /// caption
 Columns
 ///

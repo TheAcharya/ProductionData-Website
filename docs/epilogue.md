@@ -7,7 +7,7 @@ icon: octicons/rocket-24
 
 ## Use Weapon
 
-![](assets/arrival_02.gif)
+![Louise Banks opens The Universal Language, a foundation for what comes next.](assets/arrival_02.gif)
 /// caption
 Louise Banks opens The Universal Language, a foundation for what comes next.
 ///
