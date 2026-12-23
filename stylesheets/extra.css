@@ -1,0 +1,674 @@
+/* ============================================================================
+   Brand
+   ============================================================================ */
+
+/* Primary + accent #64cf7e */
+:root > * {
+  --md-primary-fg-color: #64cf7e;
+  --md-primary-fg-color--light: #9edfb0;
+  --md-primary-fg-color--dark: #3a9a52;
+  --md-accent-fg-color: #64cf7e;
+  --md-accent-fg-color--transparent: #64cf7e1a;
+}
+
+/* Same 0.05rem hairline as Zensical's header divider, resolved per scheme. */
+:root {
+  --zensical-lift: 0 0.2rem 0.5rem #0000001a;
+  --zensical-shadow: var(--zensical-lift), 0 0 0 0.05rem var(--md-default-fg-color--lightest);
+}
+[data-md-color-scheme="slate"] {
+  --zensical-lift: 0 0.2rem 0.5rem #00000040;
+  --zensical-shadow: var(--zensical-lift), 0 0 0 0.05rem var(--md-default-fg-color--lightest);
+}
+
+/* ============================================================================
+   Site chrome & content
+   ============================================================================ */
+
+/* --------------------------------------------------------------------------
+   Header & drawer logo / title
+   -------------------------------------------------------------------------- */
+
+.md-header__button.md-logo img,
+.md-header__button.md-logo svg {
+  height: 1.8rem;
+}
+
+.md-header__title {
+  font-size: 1.15rem;
+}
+
+.md-nav .md-nav__title[for=__drawer] .md-logo {
+  width: 2.2rem;
+  height: 2.2rem;
+}
+
+/* --------------------------------------------------------------------------
+   Content — figures, tables, Video.js
+   -------------------------------------------------------------------------- */
+
+.md-typeset figcaption {
+  font-size: 0.7rem;
+  max-width: 100%; /* override Zensical/Material 24rem cap */
+  margin-top: 0.5em;
+  margin-inline: auto;
+}
+
+.md-typeset__table {
+  width: 100%;
+}
+
+.md-typeset__table table:not([class]) {
+  display: table;
+  width: 100%;
+}
+
+/* Stock Video.js layout only — no custom skin */
+.md-typeset .video-js {
+  width: 100%;
+  max-width: 100%;
+  margin: 0.5rem 0 1rem;
+}
+
+/* --------------------------------------------------------------------------
+   Admonitions — download / zip / file / guide / video
+   -------------------------------------------------------------------------- */
+
+.md-typeset .admonition.download,
+.md-typeset .admonition.zip,
+.md-typeset .admonition.file,
+.md-typeset .admonition.guide {
+  border-color: var(--md-accent-fg-color);
+}
+
+.md-typeset .download > .admonition-title,
+.md-typeset .zip > .admonition-title,
+.md-typeset .file > .admonition-title,
+.md-typeset .guide > .admonition-title {
+  background-color: transparent;
+}
+
+.md-typeset .download > .admonition-title::before,
+.md-typeset .zip > .admonition-title::before,
+.md-typeset .file > .admonition-title::before,
+.md-typeset .guide > .admonition-title::before {
+  background-color: var(--md-accent-fg-color);
+}
+
+.md-typeset .download > .admonition-title::before {
+  -webkit-mask-image: var(--md-admonition-icon--download);
+  mask-image: var(--md-admonition-icon--download);
+}
+
+.md-typeset .zip > .admonition-title::before {
+  -webkit-mask-image: var(--md-admonition-icon--zip);
+  mask-image: var(--md-admonition-icon--zip);
+}
+
+.md-typeset .file > .admonition-title::before {
+  -webkit-mask-image: var(--md-admonition-icon--file);
+  mask-image: var(--md-admonition-icon--file);
+}
+
+.md-typeset .guide > .admonition-title::before {
+  -webkit-mask-image: var(--md-admonition-icon--guide);
+  mask-image: var(--md-admonition-icon--guide);
+}
+
+/* Demo expanders on Welcome */
+.md-typeset .admonition.video,
+.md-typeset details.video {
+  border-color: var(--md-accent-fg-color);
+}
+
+.md-typeset .video > .admonition-title,
+.md-typeset .video > summary {
+  background-color: transparent;
+}
+
+.md-typeset .video > .admonition-title::before,
+.md-typeset .video > summary::before {
+  background-color: var(--md-accent-fg-color);
+  -webkit-mask-image: var(--md-admonition-icon--video);
+  mask-image: var(--md-admonition-icon--video);
+}
+
+/* --------------------------------------------------------------------------
+   Navigation — keep Disclaimers in footer Previous/Next, hide from sidebar
+   -------------------------------------------------------------------------- */
+
+.md-nav--primary .md-nav__item:has(> a.md-nav__link[href$="/disclaimers/"]),
+.md-nav--primary .md-nav__item:has(> a.md-nav__link[href$="disclaimers/"]) {
+  display: none;
+}
+
+/* --------------------------------------------------------------------------
+   Badges (ReType [!badge] → Zensical)
+   Soft tint in light mode; solid fill stays readable in dark/slate
+   -------------------------------------------------------------------------- */
+
+.md-typeset .md-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+  white-space: nowrap;
+  font-size: 0.65rem;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  height: 1.35em;
+  padding: 0 0.45em;
+  margin: 0 0.15em;
+  border-radius: 0.25rem;
+  border: 1px solid transparent;
+  color: var(--md-primary-bg-color);
+  background-color: var(--md-primary-fg-color);
+}
+
+[data-md-color-scheme="default"] .md-typeset .md-badge {
+  color: var(--md-primary-fg-color);
+  background-color: color-mix(in srgb, var(--md-primary-fg-color) 16%, transparent);
+  border-color: color-mix(in srgb, var(--md-primary-fg-color) 40%, transparent);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .md-badge {
+  color: var(--md-primary-bg-color, #fff);
+  background-color: var(--md-accent-fg-color, var(--md-primary-fg-color));
+  border-color: transparent;
+  box-shadow: 0 0 0 1px color-mix(in srgb, #fff 12%, transparent);
+}
+
+/* --------------------------------------------------------------------------
+   The Acharya Technology — apps switcher
+   Matched to Zensical .md-top controls. z-index 1 stays under
+   .md-sidebar--secondary / .md-top (2) so mobile “On this page”
+   never opens beneath the FAB.
+   -------------------------------------------------------------------------- */
+
+.the-acharya-app-switcher {
+  position: fixed;
+  right: 0.8rem;
+  bottom: 1.6rem;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.5rem;
+  font-family: var(--md-text-font-family);
+  pointer-events: none;
+}
+
+@media screen and (max-width: 59.984375em) {
+  body:has(.md-sidebar--secondary [type="checkbox"]:checked) .the-acharya-app-switcher {
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+
+.the-acharya-app-switcher__fab,
+.the-acharya-app-switcher__panel {
+  pointer-events: auto;
+}
+
+.the-acharya-app-switcher__fab {
+  /* Match collapsed .md-sidebar--secondary control (~38px) */
+  position: relative;
+  width: 1.9rem;
+  height: 1.9rem;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  color: var(--md-default-fg-color--light);
+  background-color: var(--md-default-bg-color--light);
+  -webkit-backdrop-filter: blur(0.4rem);
+  backdrop-filter: blur(0.4rem);
+  box-shadow: var(--zensical-shadow);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  outline: none;
+  transition: color 125ms, background-color 125ms, transform 125ms cubic-bezier(0.4, 0, 0.2, 1);
+  animation: the-acharya-app-switcher-glow 2.4s ease-in-out infinite;
+}
+
+.the-acharya-app-switcher__fab:hover,
+.the-acharya-app-switcher__fab:focus-visible {
+  color: var(--md-accent-fg-color);
+  transform: scale(1.04);
+}
+
+.the-acharya-app-switcher[data-open="true"] .the-acharya-app-switcher__fab {
+  color: var(--md-accent-fg-color);
+  animation: none;
+  box-shadow:
+    var(--zensical-shadow),
+    0 0 0 2px color-mix(in srgb, var(--md-accent-fg-color) 55%, transparent);
+}
+
+@keyframes the-acharya-app-switcher-glow {
+  0%,
+  100% {
+    box-shadow:
+      var(--zensical-shadow),
+      0 0 0 0 color-mix(in srgb, var(--md-accent-fg-color) 0%, transparent),
+      0 0 0.35rem 0 color-mix(in srgb, var(--md-accent-fg-color) 25%, transparent);
+  }
+  50% {
+    box-shadow:
+      var(--zensical-shadow),
+      0 0 0 0.35rem color-mix(in srgb, var(--md-accent-fg-color) 28%, transparent),
+      0 0 0.75rem 0.1rem color-mix(in srgb, var(--md-accent-fg-color) 45%, transparent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .the-acharya-app-switcher__fab {
+    animation: none;
+    box-shadow:
+      var(--zensical-shadow),
+      0 0 0 2px color-mix(in srgb, var(--md-accent-fg-color) 45%, transparent),
+      0 0 0.45rem 0 color-mix(in srgb, var(--md-accent-fg-color) 35%, transparent);
+  }
+}
+
+.the-acharya-app-switcher__fab-icon {
+  width: 0.95rem;
+  height: 0.95rem;
+}
+
+.the-acharya-app-switcher__panel {
+  /* Sized for App Store–length subtitles (≤30 chars) */
+  width: min(14.25rem, calc(100vw - 1.6rem));
+  max-height: min(70vh, 26rem);
+  overflow: auto;
+  border-radius: 0.9rem;
+  background-color: var(--md-default-bg-color--light);
+  color: var(--md-default-fg-color);
+  -webkit-backdrop-filter: blur(0.4rem);
+  backdrop-filter: blur(0.4rem);
+  box-shadow: var(--md-shadow-z2);
+  -webkit-overflow-scrolling: touch;
+}
+
+.the-acharya-app-switcher__brands {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin: 0.45rem 0.55rem 0.28rem;
+}
+
+.the-acharya-app-switcher__brand {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0.1rem 0.1rem;
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.3;
+  text-align: left;
+  text-decoration: none;
+  color: #000;
+  transition: color 125ms;
+}
+
+[data-md-color-scheme="slate"] .the-acharya-app-switcher__brand {
+  color: #fff;
+}
+
+.the-acharya-app-switcher__brand:hover,
+.the-acharya-app-switcher__brand:focus-visible {
+  color: var(--md-accent-fg-color);
+  outline: none;
+}
+
+.the-acharya-app-switcher__brand-icon {
+  flex: 0 0 auto;
+  width: 0.7rem;
+  height: 0.7rem;
+  display: block;
+}
+
+.the-acharya-app-switcher__brand-label {
+  min-width: 0;
+}
+
+.the-acharya-app-switcher__divider {
+  height: 1px;
+  margin: 0.2rem 0.55rem 0.15rem;
+  background: color-mix(
+    in srgb,
+    var(--md-default-fg-color) 14%,
+    transparent
+  );
+}
+
+.the-acharya-app-switcher__list {
+  list-style: none;
+  margin: 0;
+  padding: 0.2rem 0.35rem 0.35rem;
+}
+
+.the-acharya-app-switcher__link {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.5rem 0.55rem;
+  border-radius: 0.65rem;
+  text-decoration: none;
+  color: inherit;
+  transition: background-color 125ms, color 125ms;
+}
+
+.the-acharya-app-switcher__link:hover,
+.the-acharya-app-switcher__link:focus-visible {
+  background-color: var(--md-accent-fg-color--transparent, rgba(0, 0, 0, 0.06));
+  outline: none;
+}
+
+.the-acharya-app-switcher__link:hover .the-acharya-app-switcher__name,
+.the-acharya-app-switcher__link:focus-visible .the-acharya-app-switcher__name {
+  color: var(--md-accent-fg-color);
+}
+
+.the-acharya-app-switcher__link--current .the-acharya-app-switcher__name {
+  color: var(--md-accent-fg-color);
+}
+
+.the-acharya-app-switcher__icon {
+  flex: 0 0 auto;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.45rem;
+  object-fit: cover;
+  background: var(--md-code-bg-color, rgba(0, 0, 0, 0.04));
+}
+
+.the-acharya-app-switcher__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.08rem;
+  min-width: 0;
+}
+
+.the-acharya-app-switcher__name {
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #000;
+}
+
+[data-md-color-scheme="slate"] .the-acharya-app-switcher__name {
+  color: #fff;
+}
+
+/* Scheme-prefixed so these beat the slate #fff name rule (equal 0,2,0 was losing). */
+[data-md-color-scheme="default"] .the-acharya-app-switcher__link:hover .the-acharya-app-switcher__name,
+[data-md-color-scheme="default"] .the-acharya-app-switcher__link:focus-visible .the-acharya-app-switcher__name,
+[data-md-color-scheme="default"] .the-acharya-app-switcher__link--current .the-acharya-app-switcher__name,
+[data-md-color-scheme="slate"] .the-acharya-app-switcher__link:hover .the-acharya-app-switcher__name,
+[data-md-color-scheme="slate"] .the-acharya-app-switcher__link:focus-visible .the-acharya-app-switcher__name,
+[data-md-color-scheme="slate"] .the-acharya-app-switcher__link--current .the-acharya-app-switcher__name {
+  color: var(--md-accent-fg-color);
+}
+
+.the-acharya-app-switcher__blurb {
+  font-size: 0.65rem;
+  line-height: 1.35;
+  color: var(--md-default-fg-color--light);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Sit just above the mobile TOC / secondary control (same 1.6rem baseline as .md-top) */
+@media screen and (max-width: 76.1875em) {
+  .the-acharya-app-switcher {
+    bottom: calc(1.6rem + 1.9rem + 0.35rem);
+  }
+  /* Hero landing: no TOC chip, so don’t lift the FAB into the CTA row */
+  body:has(.zensical-hero) .the-acharya-app-switcher {
+    bottom: max(1.2rem, env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* --------------------------------------------------------------------------
+   The Acharya Technology — app hero page
+   Space field + logo; scheme-aware (slate / default)
+   -------------------------------------------------------------------------- */
+body:has(.zensical-hero) {
+  overflow: hidden;
+  background: #07080d;
+}
+body:has(.zensical-hero)[data-md-color-scheme="default"] {
+  background: #eef0f8;
+}
+body:has(.zensical-hero) .md-sidebar--secondary {
+  display: none;
+}
+@media screen and (min-width: 76.25em) {
+  body:has(.zensical-hero) .md-sidebar--primary {
+    display: none;
+  }
+}
+.zensical-hero {
+  position: fixed;
+  inset: 0;
+  /* Floor at the viewport. inset stretches the hero; min-height only grows it
+     when a browser’s fixed box stops short, so the starfield still reaches the bottom. */
+  min-width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding-top: 4rem;
+  overflow: hidden;
+  background: #07080d;
+  color: #f7f7f8;
+}
+[data-md-color-scheme="default"] .zensical-hero {
+  background: #eef0f8;
+  color: #1a1c28;
+}
+.zensical-hero__canvas {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: 0;
+}
+.zensical-hero__visual {
+  /* Hidden until home-hero.js places it — avoids center→search jump on refresh */
+  position: absolute;
+  z-index: 1;
+  top: 44%;
+  left: 50%;
+  right: auto;
+  width: min(13.5rem, 28vw);
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 0;
+}
+.zensical-hero__visual.is-placed {
+  opacity: 1;
+}
+.zensical-hero__glow {
+  position: absolute;
+  inset: -55%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle, rgba(100, 207, 126, 0.16) 0%, rgba(100, 207, 126, 0.05) 42%, transparent 72%);
+  filter: blur(14px);
+  opacity: 0.85;
+}
+.zensical-hero__logo {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 22.5%;
+  /* Soft depth only — no 1px ring (that read as a line around the icon) */
+  box-shadow:
+    0 10px 28px rgba(0, 0, 0, 0.28),
+    0 0 28px rgba(100, 207, 126, 0.16);
+}
+[data-md-color-scheme="default"] .zensical-hero__logo {
+  box-shadow:
+    0 8px 22px rgba(0, 0, 0, 0.08),
+    0 0 24px rgba(100, 207, 126, 0.10);
+}
+.zensical-hero__inner {
+  /* Same horizontal track as .md-header__inner.md-grid; pad to logo left edge */
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 61rem;
+  margin: 0 auto;
+  padding: 0 clamp(1.2rem, 5vw, 3.5rem) max(3.5rem, calc(1.5rem + env(safe-area-inset-bottom, 0px))) 1rem;
+  text-align: left;
+}
+.zensical-hero__title,
+.zensical-hero__lede,
+.zensical-hero__actions {
+  max-width: 26rem;
+}
+/* Hero has no “On this page” control — keep FAB at the true bottom corner */
+body:has(.zensical-hero) .the-acharya-app-switcher {
+  bottom: max(1.2rem, env(safe-area-inset-bottom, 0px));
+}
+@media screen and (max-width: 64em) {
+  .zensical-hero__visual {
+    top: 38%;
+    width: min(11rem, 36vw);
+    opacity: 0.95;
+  }
+}
+@media screen and (max-width: 45em) {
+  .zensical-hero__visual {
+    top: 36%;
+    width: min(10rem, 42vw);
+  }
+}
+.zensical-hero__title {
+  color: #f7f7f8;
+  font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0 0 0.4rem;
+  text-align: left;
+}
+[data-md-color-scheme="default"] .zensical-hero__title {
+  color: #1a1c28;
+}
+.zensical-hero__lede {
+  color: rgba(247, 247, 248, 0.72);
+  font-size: clamp(0.9rem, 1.4vw, 1rem);
+  line-height: 1.45;
+  margin: 0;
+  text-align: left;
+}
+[data-md-color-scheme="default"] .zensical-hero__lede {
+  color: rgba(26, 28, 40, 0.72);
+}
+/* Spacing only — don’t raise specificity on font-size (md-typeset h1 would jump) */
+.zensical-hero__inner.md-typeset h1.zensical-hero__title {
+  margin-bottom: 0.55rem;
+}
+.zensical-hero__inner.md-typeset p.zensical-hero__lede {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+.zensical-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+@media screen and (max-width: 45em) {
+  .zensical-hero__actions {
+    /* Clear the Acharya FAB so Learn more is not covered */
+    padding-right: 3.25rem;
+  }
+}
+/* Solid controls. Hairline matches the Zensical header divider in both schemes. */
+.zensical-hero .md-typeset .md-button {
+  color: #f7f7f8;
+  background-color: #171a22;
+  border: 0;
+  box-shadow: var(--zensical-shadow);
+}
+.zensical-hero .md-typeset .md-button:hover,
+.zensical-hero .md-typeset .md-button:focus-visible {
+  color: #f7f7f8;
+  background-color: #262a36;
+  border: 0;
+  box-shadow: var(--zensical-shadow);
+}
+[data-md-color-scheme="default"] .zensical-hero .md-typeset .md-button {
+  color: #1a1c28;
+  background-color: #ffffff;
+}
+[data-md-color-scheme="default"] .zensical-hero .md-typeset .md-button:hover,
+[data-md-color-scheme="default"] .zensical-hero .md-typeset .md-button:focus-visible {
+  color: #1a1c28;
+  background-color: #e6e8f2;
+}
+.zensical-hero .md-typeset .md-button--primary,
+[data-md-color-scheme="default"] .zensical-hero .md-typeset .md-button--primary {
+  color: #fff;
+  background-color: var(--md-accent-fg-color);
+  border: 0;
+  box-shadow: var(--zensical-shadow);
+}
+.zensical-hero .md-typeset .md-button--primary:hover,
+.zensical-hero .md-typeset .md-button--primary:focus-visible,
+[data-md-color-scheme="default"] .zensical-hero .md-typeset .md-button--primary:hover,
+[data-md-color-scheme="default"] .zensical-hero .md-typeset .md-button--primary:focus-visible {
+  color: #fff;
+  background-color: var(--md-primary-fg-color--dark);
+  border: 0;
+}
+body:has(.zensical-hero) .the-acharya-app-switcher__fab {
+  background-color: #171a22;
+  color: #f7f7f8;
+  border: 0;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+body:has(.zensical-hero) .the-acharya-app-switcher__fab:hover,
+body:has(.zensical-hero) .the-acharya-app-switcher__fab:focus-visible {
+  color: #f7f7f8;
+  background-color: #262a36;
+  border: 0;
+}
+body:has(.zensical-hero) .the-acharya-app-switcher[data-open="true"] .the-acharya-app-switcher__fab {
+  color: var(--md-accent-fg-color);
+  background-color: #171a22;
+  border: 0;
+  box-shadow: var(--zensical-shadow);
+  animation: none;
+}
+body[data-md-color-scheme="default"]:has(.zensical-hero) .the-acharya-app-switcher__fab {
+  background-color: #ffffff;
+  color: #1a1c28;
+}
+body[data-md-color-scheme="default"]:has(.zensical-hero) .the-acharya-app-switcher__fab:hover,
+body[data-md-color-scheme="default"]:has(.zensical-hero) .the-acharya-app-switcher__fab:focus-visible {
+  color: #1a1c28;
+  background-color: #e6e8f2;
+}
+body[data-md-color-scheme="default"]:has(.zensical-hero) .the-acharya-app-switcher[data-open="true"] .the-acharya-app-switcher__fab {
+  color: var(--md-accent-fg-color);
+  background-color: #ffffff;
+}
